@@ -481,6 +481,15 @@ tr:hover td{background:rgba(255,255,255,.02);}
               <label class="tog"><input type="checkbox" id="f-trend"/><span class="tog-s"></span></label>
               <span class="tog-label">Incluir no Top Trends</span>
             </div>
+            <label style="margin-top:12px;">Posição na lista</label>
+            <select id="f-trend-pos" onchange="if(this.value)document.getElementById('f-trend').checked=true;" style="width:100%;padding:11px 12px;background:var(--card,#181818);color:inherit;border:1px solid #2a2a2a;border-radius:4px;font-size:13px;">
+              <option value="">Automática (mais novas primeiro)</option>
+              <option value="1">1º lugar (topo)</option>
+              <option value="2">2º lugar</option>
+              <option value="3">3º lugar</option>
+              <option value="4">4º lugar</option>
+              <option value="5">5º lugar</option>
+            </select>
           </div>
         </div>
         <div class="br">
@@ -1260,6 +1269,7 @@ async function salvar(){
     imgCredito:document.getElementById('f-img-credito').value.trim()||undefined,
     destaque:document.getElementById('f-dest').checked,
     trend:!!(document.getElementById('f-trend')&&document.getElementById('f-trend').checked),
+    trendPos:(document.getElementById('f-trend')&&document.getElementById('f-trend').checked&&document.getElementById('f-trend-pos').value)?parseInt(document.getElementById('f-trend-pos').value,10):undefined,
     data:document.getElementById('f-data').value||new Date().toISOString().slice(0,10),
     autor:document.getElementById('f-autor').value.trim()||'Reggaetime Staff'
   };
@@ -1279,6 +1289,7 @@ function limpar(){
   document.getElementById('f-autor').value='Reggaetime Staff';
   document.getElementById('f-dest').checked=false;
   if(document.getElementById('f-trend'))document.getElementById('f-trend').checked=false;
+  if(document.getElementById('f-trend-pos'))document.getElementById('f-trend-pos').value='';
   document.getElementById('f-data').value=new Date().toISOString().slice(0,10);
   document.getElementById('form-title').textContent='Nova Notícia';
   clearImg();
@@ -1299,6 +1310,7 @@ async function editarNot(id){
   const cred=document.getElementById('f-img-credito');if(cred)cred.value=n.imgCredito||'';
   document.getElementById('f-dest').checked=!!n.destaque;
   if(document.getElementById('f-trend'))document.getElementById('f-trend').checked=normBool(n.trend);
+  if(document.getElementById('f-trend-pos'))document.getElementById('f-trend-pos').value=n.trendPos?String(n.trendPos):'';
   document.getElementById('f-data').value=n.data||'';
   document.getElementById('f-autor').value=n.autor||'Reggaetime Staff';
   document.getElementById('form-title').textContent='Editar Notícia';

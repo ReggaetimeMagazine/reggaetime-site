@@ -964,7 +964,10 @@ function buildTrending(news){
   // Top Trends = seleção da redação (marcada no admin) + completa com matérias que
   // ainda não aparecem no começo da home, para não repetir o que já está na primeira tela.
   const porData=[...news].sort((x,y)=>String(y.data||'').localeCompare(String(x.data||'')));
-  const manuais=porData.filter(n=>normBool(n.trend)).slice(0,5);
+  // quem tem posição escolhida (1 a 5) vem na ordem pedida; os demais marcados vêm depois, do mais novo ao mais antigo
+  const manuais=porData.filter(n=>normBool(n.trend))
+    .sort((x,y)=>((parseInt(x.trendPos,10)||99)-(parseInt(y.trendPos,10)||99)))
+    .slice(0,5);
   const usados=new Set(manuais.map(n=>n.id));
   const jaNaHome=new Set(porData.slice(0,6).map(n=>n.id));
   const extras=porData.filter(n=>!usados.has(n.id)&&!jaNaHome.has(n.id));
