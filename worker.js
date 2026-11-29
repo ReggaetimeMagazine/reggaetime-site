@@ -255,6 +255,11 @@ export default {
       return origin(request);
     }
 
+    // 1c2) /materia e /materia/ (sem matéria) não são páginas: levam para a home em vez de dar 404
+    if(url.pathname==='/materia'||url.pathname==='/materia/'){
+      return Response.redirect(CANON + '/', 301);
+    }
+
     // 1d) página própria de cada matéria: /materia/<id>
     if(url.pathname.startsWith('/materia/')){
       try{
