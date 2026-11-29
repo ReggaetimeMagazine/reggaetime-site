@@ -475,6 +475,13 @@ tr:hover td{background:rgba(255,255,255,.02);}
               <span class="tog-label">Marcar como destaque</span>
             </div>
           </div>
+          <div class="fg" style="justify-content:center;">
+            <label>Top Trends (coluna lateral do site)</label>
+            <div class="tog-wrap">
+              <label class="tog"><input type="checkbox" id="f-trend"/><span class="tog-s"></span></label>
+              <span class="tog-label">Incluir no Top Trends</span>
+            </div>
+          </div>
         </div>
         <div class="br">
           <button class="btn btn-p" onclick="salvar()">✅ Publicar Notícia</button>
@@ -1252,6 +1259,7 @@ async function salvar(){
     imgPosition:(xVal!=='50'||yVal!=='50')?`${xVal}% ${yVal}%`:undefined,
     imgCredito:document.getElementById('f-img-credito').value.trim()||undefined,
     destaque:document.getElementById('f-dest').checked,
+    trend:!!(document.getElementById('f-trend')&&document.getElementById('f-trend').checked),
     data:document.getElementById('f-data').value||new Date().toISOString().slice(0,10),
     autor:document.getElementById('f-autor').value.trim()||'Reggaetime Staff'
   };
@@ -1270,6 +1278,7 @@ function limpar(){
   document.getElementById('f-cat').value='';
   document.getElementById('f-autor').value='Reggaetime Staff';
   document.getElementById('f-dest').checked=false;
+  if(document.getElementById('f-trend'))document.getElementById('f-trend').checked=false;
   document.getElementById('f-data').value=new Date().toISOString().slice(0,10);
   document.getElementById('form-title').textContent='Nova Notícia';
   clearImg();
@@ -1289,6 +1298,7 @@ async function editarNot(id){
   document.getElementById('f-img-url').value=n.imagem||'';
   const cred=document.getElementById('f-img-credito');if(cred)cred.value=n.imgCredito||'';
   document.getElementById('f-dest').checked=!!n.destaque;
+  if(document.getElementById('f-trend'))document.getElementById('f-trend').checked=normBool(n.trend);
   document.getElementById('f-data').value=n.data||'';
   document.getElementById('f-autor').value=n.autor||'Reggaetime Staff';
   document.getElementById('form-title').textContent='Editar Notícia';

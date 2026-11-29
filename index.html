@@ -523,7 +523,7 @@ a.alink{color:inherit;text-decoration:none;}
       </div>
     </div>
     <div class="sidebar-sec">
-      <div class="sec-head" style="margin-bottom:12px;"><div class="sec-accent"></div><h2>Últimas notícias</h2><div class="sec-line"></div></div>
+      <div class="sec-head" style="margin-bottom:12px;"><div class="sec-accent"></div><h2>Top Trends</h2><div class="sec-line"></div></div>
       <div class="trending-list" id="trending-list"></div>
     </div>
     <div class="sidebar-sec">
@@ -961,8 +961,15 @@ function ea(s){return String(s||'').replace(/&/g,'&amp;').replace(/"/g,'&quot;')
 function openLink(e,id){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return true;e.preventDefault();e.stopPropagation();openArt(id);return false;}
 function lk(n,t){return `<a class="alink" href="/materia/${encodeURIComponent(n.id)}" onclick="return openLink(event,'${n.id}')">${t}</a>`;}
 function buildTrending(news){
-  const recentes=[...news].sort((x,y)=>String(y.data||'').localeCompare(String(x.data||''))).slice(0,5);
-  document.getElementById('trending-list').innerHTML=recentes.map((n,i)=>`
+  // Top Trends = seleção da redação (marcada no admin) + completa com matérias que
+  // ainda não aparecem no começo da home, para não repetir o que já está na primeira tela.
+  const porData=[...news].sort((x,y)=>String(y.data||'').localeCompare(String(x.data||'')));
+  const manuais=porData.filter(n=>normBool(n.trend)).slice(0,5);
+  const usados=new Set(manuais.map(n=>n.id));
+  const jaNaHome=new Set(porData.slice(0,6).map(n=>n.id));
+  const extras=porData.filter(n=>!usados.has(n.id)&&!jaNaHome.has(n.id));
+  const lista=manuais.concat(extras).slice(0,5);
+  document.getElementById('trending-list').innerHTML=lista.map((n,i)=>`
     <div class="trend-item" onclick="openArt('${n.id}')"><div class="trend-num">${i+1}</div><h5>${lk(n,n.titulo)}</h5></div>`).join('');
 }
 function buildTags(news){
