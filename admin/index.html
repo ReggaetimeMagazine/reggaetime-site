@@ -1256,7 +1256,12 @@ async function salvar(){
   const news=await getNews();
   // Usa slug se preenchido, senão usa f-id existente, senão gera automático
   const slugVal=document.getElementById('f-slug').value.trim();
-  const id=document.getElementById('f-id').value||(slugVal?makeSlug(slugVal):gerarId());
+  const oldId=document.getElementById('f-id').value;
+  const novoSlug=slugVal?makeSlug(slugVal):'';
+  // editando uma matéria e mudando o endereço (slug): troca o endereço dela
+  const renomear=!!(oldId&&slugVal&&slugVal!==oldId&&novoSlug&&novoSlug!==oldId);
+  if(renomear&&news.some(n=>n.id===novoSlug)){toast('Já existe outra matéria com esse endereço. Altere o texto do endereço.','error');return;}
+  const id=renomear?novoSlug:(oldId||(novoSlug||gerarId()));
   const img=document.getElementById('f-img-url').value.trim();
   const xVal=document.getElementById('pos-x')?document.getElementById('pos-x').value:'50';
   const yVal=document.getElementById('pos-y')?document.getElementById('pos-y').value:'50';
@@ -1274,10 +1279,14 @@ async function salvar(){
     autor:document.getElementById('f-autor').value.trim()||'Reggaetime Staff'
   };
   if(!obj.imgPosition)delete obj.imgPosition;
-  const idx=news.findIndex(n=>n.id===id);
-  if(idx>=0)news[idx]=obj;else news.unshift(obj);
+  let idx=news.findIndex(n=>n.id===id);
+  if(renomear){
+    const k=news.findIndex(n=>n.id===oldId);
+    if(k>=0){news[k]=obj;idx=k;}else{news.unshift(obj);idx=-1;}
+    setDeleted([...getDeleted(),oldId]);   // o endereço antigo não volta do servidor
+  }else if(idx>=0)news[idx]=obj;else news.unshift(obj);
   await setNews(news);
-  toast(idx>=0?'✅ Notícia atualizada!':'✅ Notícia publicada!');
+  toast(renomear?'✅ Endereço da matéria alterado!':(idx>=0?'✅ Notícia atualizada!':'✅ Notícia publicada!'));
   limpar();
   goPage('lista',document.querySelectorAll('.mi')[2]);
 }
