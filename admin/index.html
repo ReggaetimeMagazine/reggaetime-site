@@ -827,7 +827,8 @@ tr:hover td{background:rgba(255,255,255,.02);}
 
       <!-- CATÁLOGO DE MÚSICAS -->
       <div class="fc">
-        <h2>🎶 Adicionar Música ao Catálogo</h2>
+        <h2 id="mus-form-title">🎶 Adicionar Música ao Catálogo</h2>
+        <input type="hidden" id="mus-edit-id"/>
         <div class="fr">
           <div class="fg">
             <label>Artista cadastrado (opcional)</label>
@@ -870,6 +871,34 @@ tr:hover td{background:rgba(255,255,255,.02);}
             <input id="mus-yt-link" type="url" placeholder="https://youtube.com/watch?v=..."/>
           </div>
         </div>
+        <!-- FICHA TÉCNICA -->
+        <div style="margin:6px 0 16px;padding:18px 18px 4px;border:1px solid rgba(255,215,0,.15);border-radius:6px;background:rgba(255,215,0,.03);">
+          <div style="font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--yellow);margin-bottom:4px;">📋 Ficha técnica / créditos</div>
+          <div style="font-size:11px;color:var(--muted);margin-bottom:14px;letter-spacing:.02em;">Tudo opcional — o que ficar vazio não aparece no site.</div>
+          <div class="fr">
+            <div class="fg"><label>Participação (feat.)</label><input id="mus-feat" type="text" placeholder="Ex: Craigy T"/></div>
+            <div class="fg"><label>Composição</label><input id="mus-compositor" type="text" placeholder="Ex: Arcanjo Ras, Craigy T"/></div>
+          </div>
+          <div class="fr">
+            <div class="fg"><label>Produção / Beat</label><input id="mus-produtor" type="text" placeholder="Ex: Max Nos Beatz"/></div>
+            <div class="fg"><label>Gravação / Estúdio</label><input id="mus-estudio" type="text" placeholder="Ex: Estúdio Reggaetime — São Paulo"/></div>
+          </div>
+          <div class="fr">
+            <div class="fg"><label>Mixagem</label><input id="mus-mix" type="text" placeholder="Quem mixou"/></div>
+            <div class="fg"><label>Masterização</label><input id="mus-master" type="text" placeholder="Quem masterizou"/></div>
+          </div>
+          <div class="fr">
+            <div class="fg"><label>Selo / Gravadora</label><input id="mus-selo" type="text" value="Reggaetime Records"/></div>
+            <div class="fg"><label>Data de lançamento</label><input id="mus-data" type="date"/></div>
+          </div>
+          <div class="fr">
+            <div class="fg"><label>Arte da capa</label><input id="mus-arte" type="text" placeholder="Quem fez a capa"/></div>
+            <div class="fg"><label>Outros créditos</label><input id="mus-outros" type="text" placeholder="Ex: Direção do clipe: Fulano"/></div>
+          </div>
+          <div class="fr full">
+            <div class="fg"><label>Sobre a música (aparece na ficha)</label><textarea id="mus-desc" style="min-height:70px;" placeholder="Breve texto sobre o lançamento..."></textarea></div>
+          </div>
+        </div>
         <div class="fr full">
           <div class="fg">
             <label>Capa da Música</label>
@@ -898,7 +927,7 @@ tr:hover td{background:rgba(255,255,255,.02);}
           </div>
         </div>
         <div class="br">
-          <button class="btn btn-p" onclick="saveMusica()">🎵 Salvar Música</button>
+          <button class="btn btn-p" id="mus-save-btn" onclick="saveMusica()">🎵 Salvar Música</button>
           <button class="btn btn-s" onclick="clearMusForm()">🗑 Limpar</button>
         </div>
       </div>
@@ -1813,24 +1842,58 @@ function saveMusica(){
   const art=artistaId?getArtistas().find(a=>a.id===artistaId):null;
   const artistaNome=art?art.nome:(document.getElementById('mus-artista-nome').value.trim()||MUS_ARTISTA_PADRAO);
   const musicas=getMusicas();
-  musicas.push({
-    id:'mus_'+Date.now(),
+  const editId=document.getElementById('mus-edit-id').value;
+  const v=id=>(document.getElementById(id).value||'').trim();
+  const obj={
+    id:editId||'mus_'+Date.now(),
     artistaId,
     artistaNome,
     titulo,
     tipo:document.getElementById('mus-tipo').value,
-    ano:document.getElementById('mus-ano').value,
-    link:document.getElementById('mus-link').value.trim(),
-    ytlink:document.getElementById('mus-yt-link').value.trim(),
+    ano:v('mus-ano'),
+    link:v('mus-link'),
+    ytlink:v('mus-yt-link'),
     capa:recGetImg('capa')||'',
     destaque:document.getElementById('mus-dest').checked
-  });
+  };
+  MUS_FICHA.forEach(([campo,elId])=>{const x=v(elId);if(x)obj[campo]=x;});
+  if(editId){
+    const i=musicas.findIndex(m=>m.id===editId);
+    if(i>=0)musicas[i]=obj;else musicas.push(obj);
+  }else musicas.push(obj);
   setMusicas(musicas);
   clearMusForm();renderMusicas();
-  toast('🎵 Música adicionada!');
+  toast(editId?'✅ Música atualizada!':'🎵 Música adicionada!');
+}
+// campo no JSON ↔ id do campo no formulário
+const MUS_FICHA=[['feat','mus-feat'],['compositor','mus-compositor'],['produtor','mus-produtor'],['estudio','mus-estudio'],['mixagem','mus-mix'],['masterizacao','mus-master'],['selo','mus-selo'],['dataLancamento','mus-data'],['arte','mus-arte'],['outros','mus-outros'],['desc','mus-desc']];
+function editMusica(id){
+  const m=getMusicas().find(x=>x.id===id);if(!m)return;
+  clearMusForm();
+  document.getElementById('mus-edit-id').value=m.id;
+  const sel=document.getElementById('mus-artista-sel');
+  sel.value=(m.artistaId&&getArtistas().some(a=>a.id===m.artistaId))?m.artistaId:'';
+  musToggleNomeLivre();
+  document.getElementById('mus-artista-nome').value=sel.value?'':(m.artistaNome||'');
+  document.getElementById('mus-titulo').value=m.titulo||'';
+  document.getElementById('mus-tipo').value=m.tipo||'Single';
+  document.getElementById('mus-ano').value=m.ano||'';
+  document.getElementById('mus-link').value=m.link||'';
+  document.getElementById('mus-yt-link').value=m.ytlink||'';
+  document.getElementById('mus-dest').checked=!!m.destaque;
+  MUS_FICHA.forEach(([campo,elId])=>{document.getElementById(elId).value=m[campo]||'';});
+  if(!m.selo)document.getElementById('mus-selo').value='';
+  if(m.capa){recImgData.capa=m.capa;recShowPreview('capa',m.capa);}
+  document.getElementById('mus-form-title').textContent='✏️ Editar Música — '+(m.titulo||'');
+  document.getElementById('mus-save-btn').textContent='💾 Salvar Alterações';
+  document.getElementById('mus-form-title').scrollIntoView({behavior:'smooth'});
 }
 function clearMusForm(){
-  ['mus-titulo','mus-link','mus-yt-link','mus-capa-url','mus-ano','mus-artista-nome'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  ['mus-titulo','mus-link','mus-yt-link','mus-capa-url','mus-ano','mus-artista-nome','mus-edit-id'].concat(MUS_FICHA.map(f=>f[1])).forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  document.getElementById('mus-selo').value=MUS_ARTISTA_PADRAO;
+  document.getElementById('mus-tipo').value='Single';
+  document.getElementById('mus-form-title').textContent='🎶 Adicionar Música ao Catálogo';
+  document.getElementById('mus-save-btn').textContent='🎵 Salvar Música';
   document.getElementById('mus-artista-sel').value='';
   musToggleNomeLivre();
   document.getElementById('mus-dest').checked=false;
@@ -1855,7 +1918,7 @@ function renderMusicas(){
       <td><span class="cat-tag">${m.tipo||'—'}</span></td>
       <td style="font-size:12px;color:var(--muted);">${m.ano||'—'}</td>
       <td>${m.destaque?'<span class="dest-tag">⭐ Destaque</span>':'<span style="color:var(--muted);font-size:11px;">—</span>'}</td>
-      <td><button class="bsm bsm-d" onclick="deleteMusica('${m.id}')">✕</button></td>
+      <td><div class="acts"><button class="bsm bsm-e" onclick="editMusica('${m.id}')">✏️ Editar</button><button class="bsm bsm-d" onclick="deleteMusica('${m.id}')">✕</button></div></td>
     </tr>`;
   }).join('');
 }
