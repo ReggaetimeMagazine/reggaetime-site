@@ -835,9 +835,10 @@ tr:hover td{background:rgba(255,255,255,.02);}
             <select id="mus-artista-sel" onchange="musToggleNomeLivre()">
               <option value="">— Sem artista cadastrado —</option>
             </select>
-            <div id="mus-nome-livre-wrap" style="margin-top:8px;">
-              <input id="mus-artista-nome" type="text" placeholder="Nome que aparece no site (padrão: Reggaetime Records)" style="width:100%;"/>
-              <div style="font-size:10px;color:var(--muted);letter-spacing:.04em;margin-top:4px;">Sem foto e sem perfil de artista — só o nome em texto.</div>
+            <div id="mus-nome-livre-wrap" style="margin-top:12px;display:flex;flex-direction:column;gap:7px;">
+              <label style="color:var(--yellow);">🎤 Nome do artista principal *</label>
+              <input id="mus-artista-nome" type="text" placeholder="Ex: Arcanjo Ras" style="width:100%;"/>
+              <div style="font-size:10px;color:var(--muted);letter-spacing:.04em;">Só o artista principal. Quem divide a faixa vai em "Parceria com outro artista", na ficha técnica abaixo. Se ficar vazio, aparece "Reggaetime Records".</div>
             </div>
           </div>
           <div class="fg">
@@ -1886,7 +1887,7 @@ function editMusica(id){
   const sel=document.getElementById('mus-artista-sel');
   sel.value=(m.artistaId&&getArtistas().some(a=>a.id===m.artistaId))?m.artistaId:'';
   musToggleNomeLivre();
-  document.getElementById('mus-artista-nome').value=sel.value?'':(m.artistaNome||'');
+  document.getElementById('mus-artista-nome').value=(sel.value||m.artistaNome===MUS_ARTISTA_PADRAO)?'':(m.artistaNome||'');
   document.getElementById('mus-titulo').value=m.titulo||'';
   document.getElementById('mus-tipo').value=m.tipo||'Single';
   document.getElementById('mus-ano').value=m.ano||'';
