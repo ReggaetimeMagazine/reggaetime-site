@@ -830,10 +830,14 @@ tr:hover td{background:rgba(255,255,255,.02);}
         <h2>🎶 Adicionar Música ao Catálogo</h2>
         <div class="fr">
           <div class="fg">
-            <label>Artista *</label>
-            <select id="mus-artista-sel">
-              <option value="">Selecione o artista...</option>
+            <label>Artista cadastrado (opcional)</label>
+            <select id="mus-artista-sel" onchange="musToggleNomeLivre()">
+              <option value="">— Sem artista cadastrado —</option>
             </select>
+            <div id="mus-nome-livre-wrap" style="margin-top:8px;">
+              <input id="mus-artista-nome" type="text" placeholder="Nome que aparece no site (padrão: Reggaetime Records)" style="width:100%;"/>
+              <div style="font-size:10px;color:var(--muted);letter-spacing:.04em;margin-top:4px;">Sem foto e sem perfil de artista — só o nome em texto.</div>
+            </div>
           </div>
           <div class="fg">
             <label>Título da Música *</label>
@@ -1791,17 +1795,28 @@ function populateArtistaSelect(){
   const sel=document.getElementById('mus-artista-sel');
   const artistas=getArtistas();
   const cur=sel.value;
-  sel.innerHTML='<option value="">Selecione o artista...</option>'+artistas.map(a=>`<option value="${a.id}">${a.nome}</option>`).join('');
+  sel.innerHTML='<option value="">— Sem artista cadastrado —</option>'+artistas.map(a=>`<option value="${a.id}">${a.nome}</option>`).join('');
   sel.value=cur;
+  musToggleNomeLivre();
 }
+// Mostra o campo de nome livre só quando nenhum artista cadastrado foi escolhido
+function musToggleNomeLivre(){
+  const sel=document.getElementById('mus-artista-sel');
+  const wrap=document.getElementById('mus-nome-livre-wrap');
+  if(sel&&wrap)wrap.style.display=sel.value?'none':'block';
+}
+const MUS_ARTISTA_PADRAO='Reggaetime Records';
 function saveMusica(){
   const artistaId=document.getElementById('mus-artista-sel').value;
   const titulo=document.getElementById('mus-titulo').value.trim();
-  if(!artistaId||!titulo){toast('⚠️ Artista e título obrigatórios.','warn');return;}
+  if(!titulo){toast('⚠️ Título da música obrigatório.','warn');return;}
+  const art=artistaId?getArtistas().find(a=>a.id===artistaId):null;
+  const artistaNome=art?art.nome:(document.getElementById('mus-artista-nome').value.trim()||MUS_ARTISTA_PADRAO);
   const musicas=getMusicas();
   musicas.push({
     id:'mus_'+Date.now(),
     artistaId,
+    artistaNome,
     titulo,
     tipo:document.getElementById('mus-tipo').value,
     ano:document.getElementById('mus-ano').value,
@@ -1815,8 +1830,9 @@ function saveMusica(){
   toast('🎵 Música adicionada!');
 }
 function clearMusForm(){
-  ['mus-titulo','mus-link','mus-yt-link','mus-capa-url','mus-ano'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  ['mus-titulo','mus-link','mus-yt-link','mus-capa-url','mus-ano','mus-artista-nome'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
   document.getElementById('mus-artista-sel').value='';
+  musToggleNomeLivre();
   document.getElementById('mus-dest').checked=false;
   recClearImg('capa');
 }
@@ -1835,7 +1851,7 @@ function renderMusicas(){
     return`<tr>
       <td>${m.capa?`<img src="${m.capa}" class="tbl-img" onerror="this.style.display='none'">`:'<div style="width:60px;height:40px;background:var(--border);display:flex;align-items:center;justify-content:center;border-radius:3px;">🎵</div>'}</td>
       <td><div class="tbl-title">${m.link?`<a href="${m.link}" target="_blank" style="color:var(--white);text-decoration:none;">${m.titulo}</a>`:m.titulo}</div></td>
-      <td style="font-size:12px;">${art?art.nome:'—'}</td>
+      <td style="font-size:12px;">${art?art.nome:(m.artistaNome||MUS_ARTISTA_PADRAO)}${art?'':' <span style="font-size:9px;color:var(--muted);letter-spacing:.08em;">(sem cadastro)</span>'}</td>
       <td><span class="cat-tag">${m.tipo||'—'}</span></td>
       <td style="font-size:12px;color:var(--muted);">${m.ano||'—'}</td>
       <td>${m.destaque?'<span class="dest-tag">⭐ Destaque</span>':'<span style="color:var(--muted);font-size:11px;">—</span>'}</td>
