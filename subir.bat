@@ -12,19 +12,20 @@ git add .
 
 echo.
 echo [2/4] Verificando mudancas...
+for /f %%i in ('powershell -NoProfile -Command "Get-Date -Format yyyy-MM-dd_HH:mm"') do set VER=%%i
 git diff --cached --quiet
 if not errorlevel 1 (
   echo.
-  echo ATENCAO: Nenhuma mudanca detectada!
-  echo Voce colou o noticias.json novo em data\ ?
+  echo Nenhuma mudanca nova nos arquivos.
+  echo Vou enviar mesmo assim o que ficou pendente de uma subida interrompida.
   echo.
-  pause
-  exit /b 0
+  goto ENVIAR
 )
 
 echo [3/4] Fazendo commit...
-for /f %%i in ('powershell -NoProfile -Command "Get-Date -Format yyyy-MM-dd_HH:mm"') do set VER=%%i
 git commit -m "update %VER%"
+
+:ENVIAR
 
 echo.
 echo [4/4] Enviando pro GitHub...
