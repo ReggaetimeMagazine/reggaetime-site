@@ -1616,9 +1616,16 @@ const MUS_KEY='rt_records_musicas';
 const REC_DEST_KEY='rt_records_destaque';
 
 function getArtistas(){return JSON.parse(localStorage.getItem(REC_KEY)||'[]');}
-function setArtistas(a){localStorage.setItem(REC_KEY,JSON.stringify(a));}
+function lsSetSafe(key,val){
+  try{localStorage.setItem(key,val);}
+  catch(e){
+    toast('❌ Não salvou: o espaço do navegador está cheio. Use imagens menores ou remova imagens antigas dos artistas.','error');
+    throw e;
+  }
+}
+function setArtistas(a){lsSetSafe(REC_KEY,JSON.stringify(a));}
 function getMusicas(){return JSON.parse(localStorage.getItem(MUS_KEY)||'[]');}
-function setMusicas(m){localStorage.setItem(MUS_KEY,JSON.stringify(m));}
+function setMusicas(m){lsSetSafe(MUS_KEY,JSON.stringify(m));}
 function getRecDest(){return JSON.parse(localStorage.getItem(REC_DEST_KEY)||'{}');}
 
 // ── RECORDS — UPLOAD DE IMAGENS ──────────────────────────────
@@ -1629,8 +1636,20 @@ function recHandleFile(file, slot){
   if(!file) return;
   const reader=new FileReader();
   reader.onload=e=>{
-    recImgData[slot]=e.target.result;
-    recShowPreview(slot, e.target.result);
+    const orig=e.target.result;
+    // reduz a imagem (máx. 1000px, JPEG) para caber no armazenamento do navegador
+    if(file.size<200*1024){recImgData[slot]=orig;recShowPreview(slot,orig);return;}
+    const im=new Image();
+    im.onload=()=>{
+      const maxPx=1000;let w=im.width,h=im.height;
+      if(w>maxPx||h>maxPx){const r=Math.min(maxPx/w,maxPx/h);w=Math.round(w*r);h=Math.round(h*r);}
+      const c=document.createElement('canvas');c.width=w;c.height=h;
+      const cx=c.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,w,h);cx.imageSmoothingQuality='high';cx.drawImage(im,0,0,w,h);
+      const out=c.toDataURL('image/jpeg',0.82);
+      recImgData[slot]=out;recShowPreview(slot,out);
+    };
+    im.onerror=()=>{recImgData[slot]=orig;recShowPreview(slot,orig);};
+    im.src=orig;
   };
   reader.readAsDataURL(file);
 }
@@ -1678,7 +1697,7 @@ function saveRecDest(){
     img:recGetImg('dest')||'',
     desc:document.getElementById('rec-dest-desc').value.trim()
   };
-  localStorage.setItem(REC_DEST_KEY,JSON.stringify(d));
+  lsSetSafe(REC_DEST_KEY,JSON.stringify(d));
   toast('⭐ Destaque da gravadora salvo!');
 }
 function loadRecDest(){
