@@ -1213,6 +1213,17 @@ async function enviarMK(){
 function openPrivacy(){document.getElementById('privacy-modal').classList.add('open');document.body.style.overflow='hidden';}
 function closePrivacy(){document.getElementById('privacy-modal').classList.remove('open');document.body.style.overflow='';}
 // ── RECORDS ──────────────────────────────────────────────────
+// link direto para a seção da gravadora: reggaetimemagazine.com/#records
+var _userMoveu=false;
+['wheel','touchstart','keydown','mousedown'].forEach(function(ev){window.addEventListener(ev,function(){_userMoveu=true;},{passive:true,once:true});});
+function goHash(){
+  const h=(location.hash||'').replace('#','');
+  if(_userMoveu||(h!=='records'&&h!=='records-section'))return;
+  const el=document.getElementById('records-section');
+  if(el)el.scrollIntoView({behavior:'auto',block:'start'});
+}
+window.addEventListener('load',function(){[300,900,1800,3000].forEach(function(t){setTimeout(goHash,t);});});
+window.addEventListener('hashchange',function(){_userMoveu=false;goHash();});
 function scrollToRecords(e){if(e)e.preventDefault();document.getElementById('records-section').scrollIntoView({behavior:'smooth'});}
 
 
