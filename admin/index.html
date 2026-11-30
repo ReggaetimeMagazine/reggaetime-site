@@ -853,6 +853,7 @@ tr:hover td{background:rgba(255,255,255,.02);}
               <option>EP</option>
               <option>Álbum</option>
               <option>Feat.</option>
+              <option>Collab</option>
               <option>Remix</option>
             </select>
           </div>
@@ -876,7 +877,17 @@ tr:hover td{background:rgba(255,255,255,.02);}
           <div style="font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--yellow);margin-bottom:4px;">📋 Ficha técnica / créditos</div>
           <div style="font-size:11px;color:var(--muted);margin-bottom:14px;letter-spacing:.02em;">Tudo opcional — o que ficar vazio não aparece no site.</div>
           <div class="fr">
-            <div class="fg"><label>Participação (feat.)</label><input id="mus-feat" type="text" placeholder="Ex: Craigy T"/></div>
+            <div class="fg"><label>Parceria com outro artista</label>
+              <div style="display:flex;gap:8px;">
+                <select id="mus-feat-tipo" style="flex:0 0 130px;">
+                  <option value="feat">feat.</option>
+                  <option value="collab">Collab</option>
+                  <option value="part">Part.</option>
+                </select>
+                <input id="mus-feat" type="text" placeholder="Ex: Craigy T" style="flex:1;min-width:0;"/>
+              </div>
+              <div style="font-size:10px;color:var(--muted);letter-spacing:.03em;margin-top:2px;">feat. → "Arcanjo Ras feat. Craigy T" · Collab → "Arcanjo Ras &amp; Craigy T" · Part. → "Arcanjo Ras part. Craigy T"</div>
+            </div>
             <div class="fg"><label>Composição</label><input id="mus-compositor" type="text" placeholder="Ex: Arcanjo Ras, Craigy T"/></div>
           </div>
           <div class="fr">
@@ -1857,6 +1868,7 @@ function saveMusica(){
     destaque:document.getElementById('mus-dest').checked
   };
   MUS_FICHA.forEach(([campo,elId])=>{const x=v(elId);if(x)obj[campo]=x;});
+  if(obj.feat)obj.featTipo=document.getElementById('mus-feat-tipo').value;
   if(editId){
     const i=musicas.findIndex(m=>m.id===editId);
     if(i>=0)musicas[i]=obj;else musicas.push(obj);
@@ -1883,6 +1895,7 @@ function editMusica(id){
   document.getElementById('mus-dest').checked=!!m.destaque;
   MUS_FICHA.forEach(([campo,elId])=>{document.getElementById(elId).value=m[campo]||'';});
   if(!m.selo)document.getElementById('mus-selo').value='';
+  document.getElementById('mus-feat-tipo').value=m.featTipo||'feat';
   if(m.capa){recImgData.capa=m.capa;recShowPreview('capa',m.capa);}
   document.getElementById('mus-form-title').textContent='✏️ Editar Música — '+(m.titulo||'');
   document.getElementById('mus-save-btn').textContent='💾 Salvar Alterações';
@@ -1892,6 +1905,7 @@ function clearMusForm(){
   ['mus-titulo','mus-link','mus-yt-link','mus-capa-url','mus-ano','mus-artista-nome','mus-edit-id'].concat(MUS_FICHA.map(f=>f[1])).forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
   document.getElementById('mus-selo').value=MUS_ARTISTA_PADRAO;
   document.getElementById('mus-tipo').value='Single';
+  document.getElementById('mus-feat-tipo').value='feat';
   document.getElementById('mus-form-title').textContent='🎶 Adicionar Música ao Catálogo';
   document.getElementById('mus-save-btn').textContent='🎵 Salvar Música';
   document.getElementById('mus-artista-sel').value='';

@@ -1382,7 +1382,7 @@ async function loadRecords(){
         </div>
         <div class="musica-card-info">
           <div class="musica-card-titulo">${ea(m.titulo)}</div>
-          <div class="musica-card-artista">${ea(nome)}${m.feat?' feat. '+ea(m.feat):''}</div>
+          <div class="musica-card-artista">${ea(musNomeCompleto(m))}</div>
           <div class="musica-card-tipo">${ea(m.tipo||'Single')}${m.ano?' · '+ea(m.ano):''}</div>
           <div class="musica-card-links">
             ${m.link?`<a class="mus-link mus-link-sp" href="${ea(m.link)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Spotify</a>`:''}
@@ -1402,18 +1402,24 @@ function musArtista(m){
   const a=_recArtistas.find(x=>x.id===m.artistaId);
   return a?a.nome:(m.artistaNome||'Reggaetime Records');
 }
+// feat. / collab / part. → como o nome aparece
+const FEAT_FMT={feat:[' feat. ','Participação (feat.)'],collab:[' & ','Collab'],part:[' part. ','Participação']};
+function musNomeCompleto(m){
+  const f=FEAT_FMT[m.featTipo]||FEAT_FMT.feat;
+  return musArtista(m)+(m.feat?f[0]+m.feat:'');
+}
 function temFicha(m){return FICHA_CAMPOS.some(([k])=>m[k])||!!m.desc;}
 function ytId(url){const r=String(url||'').match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/|live\/))([a-zA-Z0-9_-]{11})/);return r?r[1]:'';}
 function openMusica(i){
   const m=_recMusicas[i];if(!m)return;
   const vid=ytId(m.ytlink);
-  const linhas=FICHA_CAMPOS.filter(([k])=>m[k]).map(([k,rot])=>`<div class="ficha-row"><span>${rot}</span><span>${ea(k==='dataLancamento'?fmtd(m[k]):m[k])}</span></div>`).join('');
+  const linhas=FICHA_CAMPOS.filter(([k])=>m[k]).map(([k,rot])=>`<div class="ficha-row"><span>${k==='feat'?(FEAT_FMT[m.featTipo]||FEAT_FMT.feat)[1]:rot}</span><span>${ea(k==='dataLancamento'?fmtd(m[k]):m[k])}</span></div>`).join('');
   document.getElementById('mus-modal-body').innerHTML=`
     <div class="ficha-top">
       ${m.capa?`<img src="${m.capa}" alt="${ea(m.titulo)}"/>`:'<div class="ficha-ph"></div>'}
       <div>
         <div class="ficha-titulo">${ea(m.titulo)}</div>
-        <div class="ficha-artista">${ea(musArtista(m))}${m.feat?' feat. '+ea(m.feat):''}</div>
+        <div class="ficha-artista">${ea(musNomeCompleto(m))}</div>
         <div class="ficha-tipo">${ea(m.tipo||'Single')}${m.ano?' · '+ea(m.ano):''}</div>
         <div class="ficha-btns">
           ${m.link?`<a class="records-dest-btn" href="${ea(m.link)}" target="_blank" rel="noopener">Ouvir no Spotify</a>`:''}
