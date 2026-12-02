@@ -3,6 +3,19 @@
 param([string]$Root = (Get-Location).Path)
 
 $ErrorActionPreference = 'Stop'
+# Garante que o Cloudflare NAO tente publicar a pasta .git (o historico passou de 25 MB e quebrava o deploy)
+$ign = Join-Path $Root '.assetsignore'
+$raw = ''
+if (Test-Path -LiteralPath $ign) { $raw = [System.IO.File]::ReadAllText($ign) }
+$linhas = @($raw -split "`r?`n" | ForEach-Object { $_.Trim() })
+$faltam = @('.git', '.github', '*.zip', '*.ps1', 'node_modules', 'backup') | Where-Object { $linhas -notcontains $_ }
+if ($faltam.Count -gt 0) {
+  $prefixo = ''
+  if ($raw.Length -gt 0 -and -not $raw.EndsWith("`n")) { $prefixo = "`r`n" }
+  [System.IO.File]::AppendAllText($ign, $prefixo + (($faltam) -join "`r`n") + "`r`n")
+  Write-Host ('  .assetsignore atualizado: ' + ($faltam -join ', '))
+}
+
 $jsonPath = Join-Path $Root 'data\noticias.json'
 $dirImg   = Join-Path $Root 'img\n'
 

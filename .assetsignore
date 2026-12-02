@@ -7,3 +7,5 @@ backup
 *.zip
 node_modules
 *.ps1
+.git
+.github
