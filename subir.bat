@@ -7,25 +7,33 @@ echo   REGGAETIME - SUBINDO ARQUIVOS
 echo ========================================
 echo.
 
+echo [0/4] Otimizando fotos do noticias.json...
+powershell -NoProfile -ExecutionPolicy Bypass -File "%CD%\otimizar-json.ps1" -Root "%CD%"
+if errorlevel 1 (
+  echo.
+  echo ERRO na otimizacao do noticias.json. Nada foi enviado.
+  pause
+  exit /b 1
+)
+
 echo [1/4] Adicionando arquivos...
 git add .
 
 echo.
 echo [2/4] Verificando mudancas...
-for /f %%i in ('powershell -NoProfile -Command "Get-Date -Format yyyy-MM-dd_HH:mm"') do set VER=%%i
 git diff --cached --quiet
 if not errorlevel 1 (
   echo.
-  echo Nenhuma mudanca nova nos arquivos.
-  echo Vou enviar mesmo assim o que ficou pendente de uma subida interrompida.
+  echo ATENCAO: Nenhuma mudanca detectada!
+  echo Voce colou o noticias.json novo em data\ ?
   echo.
-  goto ENVIAR
+  pause
+  exit /b 0
 )
 
 echo [3/4] Fazendo commit...
+for /f %%i in ('powershell -NoProfile -Command "Get-Date -Format yyyy-MM-dd_HH:mm"') do set VER=%%i
 git commit -m "update %VER%"
-
-:ENVIAR
 
 echo.
 echo [4/4] Enviando pro GitHub...

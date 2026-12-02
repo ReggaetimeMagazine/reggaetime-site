@@ -827,19 +827,18 @@ tr:hover td{background:rgba(255,255,255,.02);}
 
       <!-- CATÁLOGO DE MÚSICAS -->
       <div class="fc">
-        <h2 id="mus-form-title">🎶 Adicionar Música ao Catálogo</h2>
-        <input type="hidden" id="mus-edit-id"/>
+        <h2>🎶 Adicionar Música ao Catálogo</h2>
         <div class="fr">
           <div class="fg">
-            <label>Artista cadastrado (opcional)</label>
-            <select id="mus-artista-sel" onchange="musToggleNomeLivre()">
-              <option value="">— Sem artista cadastrado —</option>
+            <label>Artista *</label>
+            <select id="mus-artista-sel">
+              <option value="">Selecione o artista...</option>
+              <option value="__records__">🎧 Reggaetime Records (sem artista cadastrado)</option>
             </select>
-            <div id="mus-nome-livre-wrap" style="margin-top:12px;display:flex;flex-direction:column;gap:7px;">
-              <label style="color:var(--yellow);">🎤 Nome do artista principal *</label>
-              <input id="mus-artista-nome" type="text" placeholder="Ex: Arcanjo Ras" style="width:100%;"/>
-              <div style="font-size:10px;color:var(--muted);letter-spacing:.04em;">Só o artista principal. Quem divide a faixa vai em "Parceria com outro artista", na ficha técnica abaixo. Se ficar vazio, aparece "Reggaetime Records".</div>
-            </div>
+          </div>
+          <div class="fg">
+            <label>Nome do artista (opcional)</label>
+            <input id="mus-artista-nome" type="text" placeholder="Só se o artista não estiver cadastrado"/>
           </div>
           <div class="fg">
             <label>Título da Música *</label>
@@ -854,7 +853,6 @@ tr:hover td{background:rgba(255,255,255,.02);}
               <option>EP</option>
               <option>Álbum</option>
               <option>Feat.</option>
-              <option>Collab</option>
               <option>Remix</option>
             </select>
           </div>
@@ -871,44 +869,6 @@ tr:hover td{background:rgba(255,255,255,.02);}
           <div class="fg">
             <label>▶️ Link do YouTube</label>
             <input id="mus-yt-link" type="url" placeholder="https://youtube.com/watch?v=..."/>
-          </div>
-        </div>
-        <!-- FICHA TÉCNICA -->
-        <div style="margin:6px 0 16px;padding:18px 18px 4px;border:1px solid rgba(255,215,0,.15);border-radius:6px;background:rgba(255,215,0,.03);">
-          <div style="font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--yellow);margin-bottom:4px;">📋 Ficha técnica / créditos</div>
-          <div style="font-size:11px;color:var(--muted);margin-bottom:14px;letter-spacing:.02em;">Tudo opcional — o que ficar vazio não aparece no site.</div>
-          <div class="fr">
-            <div class="fg"><label>Parceria com outro artista</label>
-              <div style="display:flex;gap:8px;">
-                <select id="mus-feat-tipo" style="flex:0 0 130px;">
-                  <option value="feat">feat.</option>
-                  <option value="collab">Collab</option>
-                  <option value="part">Part.</option>
-                </select>
-                <input id="mus-feat" type="text" placeholder="Ex: Craigy T" style="flex:1;min-width:0;"/>
-              </div>
-              <div style="font-size:10px;color:var(--muted);letter-spacing:.03em;margin-top:2px;">feat. → "Arcanjo Ras feat. Craigy T" · Collab → "Arcanjo Ras &amp; Craigy T" · Part. → "Arcanjo Ras part. Craigy T"</div>
-            </div>
-            <div class="fg"><label>Composição</label><input id="mus-compositor" type="text" placeholder="Ex: Arcanjo Ras, Craigy T"/></div>
-          </div>
-          <div class="fr">
-            <div class="fg"><label>Produção / Beat</label><input id="mus-produtor" type="text" placeholder="Ex: Max Nos Beatz"/></div>
-            <div class="fg"><label>Gravação / Estúdio</label><input id="mus-estudio" type="text" placeholder="Ex: Estúdio Reggaetime — São Paulo"/></div>
-          </div>
-          <div class="fr">
-            <div class="fg"><label>Mixagem</label><input id="mus-mix" type="text" placeholder="Quem mixou"/></div>
-            <div class="fg"><label>Masterização</label><input id="mus-master" type="text" placeholder="Quem masterizou"/></div>
-          </div>
-          <div class="fr">
-            <div class="fg"><label>Selo / Gravadora</label><input id="mus-selo" type="text" value="Reggaetime Records"/></div>
-            <div class="fg"><label>Data de lançamento</label><input id="mus-data" type="date"/></div>
-          </div>
-          <div class="fr">
-            <div class="fg"><label>Arte da capa</label><input id="mus-arte" type="text" placeholder="Quem fez a capa"/></div>
-            <div class="fg"><label>Outros créditos</label><input id="mus-outros" type="text" placeholder="Ex: Direção do clipe: Fulano"/></div>
-          </div>
-          <div class="fr full">
-            <div class="fg"><label>Sobre a música (aparece na ficha)</label><textarea id="mus-desc" style="min-height:70px;" placeholder="Breve texto sobre o lançamento..."></textarea></div>
           </div>
         </div>
         <div class="fr full">
@@ -939,7 +899,7 @@ tr:hover td{background:rgba(255,255,255,.02);}
           </div>
         </div>
         <div class="br">
-          <button class="btn btn-p" id="mus-save-btn" onclick="saveMusica()">🎵 Salvar Música</button>
+          <button class="btn btn-p" onclick="saveMusica()">🎵 Salvar Música</button>
           <button class="btn btn-s" onclick="clearMusForm()">🗑 Limpar</button>
         </div>
       </div>
@@ -1126,7 +1086,7 @@ function mergeNews(local,server,serverWins){
     if(!map.has(id)){map.set(id,normNews(l));localOnly++;return;}
     if(serverWins){
       const sv=map.get(id);
-      if(l.imagem&&l.imagem.startsWith('data:')&&!(sv.imagem||'').startsWith('data:'))sv.imagem=l.imagem;
+      if(l.imagem&&l.imagem.startsWith('data:')&&!(sv.imagem||''))sv.imagem=l.imagem;
     }else map.set(id,normNews(l));
   });
   const list=[...map.values()].sort((a,b)=>(b.data||'').localeCompare(a.data||''));
@@ -1415,7 +1375,7 @@ function handleFile(file){
   reader.readAsDataURL(file);
 }
 function handleDrop(e){e.preventDefault();document.getElementById('drop-area').classList.remove('drag');const f=e.dataTransfer.files[0];if(f&&f.type.startsWith('image/'))handleFile(f);}
-function onUrlInput(v){if(v.startsWith('http')||v.startsWith('data:'))showPrev(v);else clearImg();}
+function onUrlInput(v){if(v.startsWith('http')||v.startsWith('data:')||v.startsWith('/'))showPrev(v);else clearImg();}
 function showPrev(src){
   const wrap=document.getElementById('img-crop-wrap');
   const imgD=document.getElementById('img-prev');
@@ -1836,81 +1796,34 @@ function populateArtistaSelect(){
   const sel=document.getElementById('mus-artista-sel');
   const artistas=getArtistas();
   const cur=sel.value;
-  sel.innerHTML='<option value="">— Sem artista cadastrado —</option>'+artistas.map(a=>`<option value="${a.id}">${a.nome}</option>`).join('');
+  sel.innerHTML='<option value="">Selecione o artista...</option><option value="__records__">🎧 Reggaetime Records (sem artista cadastrado)</option>'+artistas.map(a=>`<option value="${a.id}">${a.nome}</option>`).join('');
   sel.value=cur;
-  musToggleNomeLivre();
 }
-// Mostra o campo de nome livre só quando nenhum artista cadastrado foi escolhido
-function musToggleNomeLivre(){
-  const sel=document.getElementById('mus-artista-sel');
-  const wrap=document.getElementById('mus-nome-livre-wrap');
-  if(sel&&wrap)wrap.style.display=sel.value?'none':'block';
-}
-const MUS_ARTISTA_PADRAO='Reggaetime Records';
 function saveMusica(){
-  const artistaId=document.getElementById('mus-artista-sel').value;
+  const nomeLivre=(document.getElementById('mus-artista-nome').value||'').trim();
+  const artistaId=document.getElementById('mus-artista-sel').value||(nomeLivre?'__records__':'');
   const titulo=document.getElementById('mus-titulo').value.trim();
-  if(!titulo){toast('⚠️ Título da música obrigatório.','warn');return;}
-  const art=artistaId?getArtistas().find(a=>a.id===artistaId):null;
-  const artistaNome=art?art.nome:(document.getElementById('mus-artista-nome').value.trim()||MUS_ARTISTA_PADRAO);
+  if(!artistaId||!titulo){toast('⚠️ Escolha o artista (ou "Reggaetime Records") e informe o título.','warn');return;}
   const musicas=getMusicas();
-  const editId=document.getElementById('mus-edit-id').value;
-  const v=id=>(document.getElementById(id).value||'').trim();
-  const obj={
-    id:editId||'mus_'+Date.now(),
+  musicas.push({
+    id:'mus_'+Date.now(),
     artistaId,
-    artistaNome,
+    artistaNome:nomeLivre,
     titulo,
     tipo:document.getElementById('mus-tipo').value,
-    ano:v('mus-ano'),
-    link:v('mus-link'),
-    ytlink:v('mus-yt-link'),
+    ano:document.getElementById('mus-ano').value,
+    link:document.getElementById('mus-link').value.trim(),
+    ytlink:document.getElementById('mus-yt-link').value.trim(),
     capa:recGetImg('capa')||'',
     destaque:document.getElementById('mus-dest').checked
-  };
-  MUS_FICHA.forEach(([campo,elId])=>{const x=v(elId);if(x)obj[campo]=x;});
-  if(obj.feat)obj.featTipo=document.getElementById('mus-feat-tipo').value;
-  if(editId){
-    const i=musicas.findIndex(m=>m.id===editId);
-    if(i>=0)musicas[i]=obj;else musicas.push(obj);
-  }else musicas.push(obj);
+  });
   setMusicas(musicas);
   clearMusForm();renderMusicas();
-  toast(editId?'✅ Música atualizada!':'🎵 Música adicionada!');
-}
-// campo no JSON ↔ id do campo no formulário
-const MUS_FICHA=[['feat','mus-feat'],['compositor','mus-compositor'],['produtor','mus-produtor'],['estudio','mus-estudio'],['mixagem','mus-mix'],['masterizacao','mus-master'],['selo','mus-selo'],['dataLancamento','mus-data'],['arte','mus-arte'],['outros','mus-outros'],['desc','mus-desc']];
-function editMusica(id){
-  const m=getMusicas().find(x=>x.id===id);if(!m)return;
-  clearMusForm();
-  document.getElementById('mus-edit-id').value=m.id;
-  const sel=document.getElementById('mus-artista-sel');
-  sel.value=(m.artistaId&&getArtistas().some(a=>a.id===m.artistaId))?m.artistaId:'';
-  musToggleNomeLivre();
-  document.getElementById('mus-artista-nome').value=(sel.value||m.artistaNome===MUS_ARTISTA_PADRAO)?'':(m.artistaNome||'');
-  document.getElementById('mus-titulo').value=m.titulo||'';
-  document.getElementById('mus-tipo').value=m.tipo||'Single';
-  document.getElementById('mus-ano').value=m.ano||'';
-  document.getElementById('mus-link').value=m.link||'';
-  document.getElementById('mus-yt-link').value=m.ytlink||'';
-  document.getElementById('mus-dest').checked=!!m.destaque;
-  MUS_FICHA.forEach(([campo,elId])=>{document.getElementById(elId).value=m[campo]||'';});
-  if(!m.selo)document.getElementById('mus-selo').value='';
-  document.getElementById('mus-feat-tipo').value=m.featTipo||'feat';
-  if(m.capa){recImgData.capa=m.capa;recShowPreview('capa',m.capa);}
-  document.getElementById('mus-form-title').textContent='✏️ Editar Música — '+(m.titulo||'');
-  document.getElementById('mus-save-btn').textContent='💾 Salvar Alterações';
-  document.getElementById('mus-form-title').scrollIntoView({behavior:'smooth'});
+  toast('🎵 Música adicionada!');
 }
 function clearMusForm(){
-  ['mus-titulo','mus-link','mus-yt-link','mus-capa-url','mus-ano','mus-artista-nome','mus-edit-id'].concat(MUS_FICHA.map(f=>f[1])).forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
-  document.getElementById('mus-selo').value=MUS_ARTISTA_PADRAO;
-  document.getElementById('mus-tipo').value='Single';
-  document.getElementById('mus-feat-tipo').value='feat';
-  document.getElementById('mus-form-title').textContent='🎶 Adicionar Música ao Catálogo';
-  document.getElementById('mus-save-btn').textContent='🎵 Salvar Música';
+  ['mus-titulo','mus-artista-nome','mus-link','mus-yt-link','mus-capa-url','mus-ano'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
   document.getElementById('mus-artista-sel').value='';
-  musToggleNomeLivre();
   document.getElementById('mus-dest').checked=false;
   recClearImg('capa');
 }
@@ -1929,11 +1842,11 @@ function renderMusicas(){
     return`<tr>
       <td>${m.capa?`<img src="${m.capa}" class="tbl-img" onerror="this.style.display='none'">`:'<div style="width:60px;height:40px;background:var(--border);display:flex;align-items:center;justify-content:center;border-radius:3px;">🎵</div>'}</td>
       <td><div class="tbl-title">${m.link?`<a href="${m.link}" target="_blank" style="color:var(--white);text-decoration:none;">${m.titulo}</a>`:m.titulo}</div></td>
-      <td style="font-size:12px;">${art?art.nome:(m.artistaNome||MUS_ARTISTA_PADRAO)}${art?'':' <span style="font-size:9px;color:var(--muted);letter-spacing:.08em;">(sem cadastro)</span>'}</td>
+      <td style="font-size:12px;">${art?art.nome:(m.artistaNome||(m.artistaId==='__records__'?'Reggaetime Records':'—'))}</td>
       <td><span class="cat-tag">${m.tipo||'—'}</span></td>
       <td style="font-size:12px;color:var(--muted);">${m.ano||'—'}</td>
       <td>${m.destaque?'<span class="dest-tag">⭐ Destaque</span>':'<span style="color:var(--muted);font-size:11px;">—</span>'}</td>
-      <td><div class="acts"><button class="bsm bsm-e" onclick="editMusica('${m.id}')">✏️ Editar</button><button class="bsm bsm-d" onclick="deleteMusica('${m.id}')">✕</button></div></td>
+      <td><button class="bsm bsm-d" onclick="deleteMusica('${m.id}')">✕</button></td>
     </tr>`;
   }).join('');
 }

@@ -286,6 +286,12 @@ export default {
         const news = await getNews(origin, base);
         const art  = news.find(n => String(n.id) === id);
         const m    = art && /^data:(image\/[\w.+-]+);base64,(.+)$/s.exec(String(art.imagem||''));
+        // foto já é um arquivo (/img/n/...) ou link: leva direto para ela
+        const im0 = art ? String(art.imagem||'') : '';
+        if(!m && im0){
+          if(/^https?:\/\//i.test(im0)) return Response.redirect(im0, 302);
+          if(im0.startsWith('/')) return Response.redirect(CANON + im0, 302);
+        }
         if(m){
           const bin = atob(m[2]);
           const buf = new Uint8Array(bin.length);

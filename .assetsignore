@@ -6,3 +6,4 @@ subir_novo.bat
 backup
 *.zip
 node_modules
+*.ps1
