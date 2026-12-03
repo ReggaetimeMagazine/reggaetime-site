@@ -1,6 +1,19 @@
 {
   "noticias": [
     {
+      "id": "nao-sou-dj-mad-professor-e-a-engenharia-de-som-por-tras-do-dub",
+      "titulo": "“Não sou DJ”: Mad Professor e a engenharia de som por trás do dub",
+      "resumo": "Mad Professor e as diferenças entre a discotecagem, a engenharia de som e a produção musical na cultura dub.",
+      "conteudo": "Em entrevista ao jornal francês Sud Ouest, Mad Professor afirmou não ser DJ. A declaração permite explorar as particularidades do trabalho de um dos principais produtores da segunda geração do dub.\n\nNascido em Georgetown, na Guiana, Neil Fraser desenvolveu desde a infância um interesse pela eletrônica e pelo funcionamento dos equipamentos sonoros.\n\nSua trajetória profissional está diretamente relacionada à evolução das técnicas de gravação e mixagem utilizadas na música jamaicana.\n\n## A mesa de mixagem como instrumento musical\n\nDesenvolvido na Jamaica, o dub surgiu da experimentação com gravações de reggae, especialmente através do trabalho de pioneiros como King Tubby e Lee Scratch Perry.\n\nA técnica permite manipular individualmente os instrumentos e as vozes de uma gravação, destacando determinados elementos e modificando sua estrutura sonora.\n\nO baixo e a bateria assumem frequentemente posições centrais, enquanto efeitos como delay, eco e reverberação são utilizados para transformar as composições.\n\nNas apresentações de live dub, essas intervenções podem acontecer em tempo real, utilizando a mesa de mixagem como instrumento musical.\n\n## DJ, selector e deejay\n\nNa cultura dos sound systems jamaicanos, existem diferenças históricas entre as funções de selector, deejay e engenheiro de som.\n\nO selector é responsável pela seleção musical, enquanto o deejay utiliza o microfone para interpretar versos sobre as bases instrumentais.\n\nEm outros contextos musicais, o termo DJ passou a identificar principalmente o profissional responsável pela seleção, reprodução e mixagem de músicas.\n\nJá o produtor de dub trabalha diretamente na construção e transformação das gravações, podendo também exercer as funções de engenheiro de som e remixer.\n\nEssas atividades não são necessariamente excludentes, mas possuem características técnicas distintas.\n\n## A importância da Ariwa Sounds\n\nFundada em 1979, a Ariwa Sounds tornou-se uma importante referência na produção independente de reggae e dub no Reino Unido.\n\nEm 1982, Mad Professor iniciou a série _Dub Me Crazy_, consolidando sua identidade musical através da experimentação sonora.\n\nSua trajetória inclui trabalhos com Lee Scratch Perry, Horace Andy, Sly & Robbie e diversos outros artistas.\n\n## Além das fronteiras do reggae\n\nEm 1995, Mad Professor lançou _No Protection_, uma releitura em dub do álbum _Protection_, do grupo britânico Massive Attack.\n\nO projeto aproximou as técnicas tradicionais do dub jamaicano da música eletrônica britânica e do trip-hop.\n\nSua produção também alcançou outros segmentos musicais, demonstrando as possibilidades de aplicação das técnicas do dub em diferentes gêneros.",
+      "categoria": "Cultura",
+      "imagem": "/img/n/cdc283ebb0e3380b.jpg",
+      "imgPosition": "94% 26%",
+      "destaque": false,
+      "trend": true,
+      "data": "2026-12-03",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "light-adey-zuma-rock-roots-reggae-nigeria",
       "titulo": "Light Adey apresenta Zuma Rock e antecipa sua segunda coletânea musical",
       "resumo": "Cantor nigeriano Light Adey lança em 3 de dezembro o single Zuma Rock, inspirado nos Salmos de Davi e acompanhado de videoclipe oficial.",
@@ -919,6 +932,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-03T18:41:28.675Z"
+    "exported": "2026-12-03T21:01:55.033Z"
   }
 }
