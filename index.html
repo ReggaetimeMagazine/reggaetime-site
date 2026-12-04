@@ -1028,29 +1028,41 @@ function openArt(id,noPush){
   document.getElementById('m-meta').textContent=`Por ${art.autor} · ${fmtd(art.data)}`;
   // remove carimbos colados do WhatsApp, ex.: "[21:43, 04/08/2026] Leonardo vitor: "
   const rawTexto=(art.conteudo||art.resumo||'').replace(/^\s*\[\d{1,2}:\d{2}, \d{1,2}\/\d{1,2}\/\d{4}\][^:\n]{0,40}:\s*/gm,'');
-  // ── parseConteudo: suporta [img:...], ## H2, > quote, **bold**, _italic_
+  // ── parseConteudo: suporta [img:...], [yt:...], ## H2, > quote, **bold**, _italic_
   function parseConteudo(texto){
     return texto.split('\n').map(linha=>{
       if(!linha.trim())return '';
+      // YouTube embed
+      if(linha.trim().startsWith('[yt:')){
+        const ytUrl=linha.trim().slice(4,-1);
+        const m=ytUrl.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/)?)([a-zA-Z0-9_-]{11})/);
+        const videoId=m?m[1]:'';
+        if(videoId)return`<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:8px;margin:20px 0;"><iframe src="https://www.youtube.com/embed/${videoId}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;" allowfullscreen loading="lazy"></iframe></div>`;
+        return`<a href="${ytUrl}" target="_blank" style="color:#FFD700;">${ytUrl}</a>`;
+      }
+      // Imagem inline
       if(linha.trim().startsWith('[img:')){
         const src=linha.trim().slice(5,-1);
         return`<img src="${src}" style="max-width:100%;border-radius:6px;margin:20px 0;display:block;" alt=""/>`;
       }
-      if(linha.startsWith('## '))return`<h2 style="font-family:'Oswald',sans-serif;font-size:20px;font-weight:700;color:#fff;margin:28px 0 10px;letter-spacing:.04em;">${linha.slice(3)}</h2>`;
-      if(linha.startsWith('> '))return`<blockquote style="border-left:3px solid #FFD700;padding:12px 18px;margin:18px 0;background:rgba(255,215,0,.12);font-style:italic;color:#555;border-radius:0 4px 4px 0;">${linha.slice(2)}</blockquote>`;
+      if(linha.startsWith('## '))return`<h2 style="font-family:'Oswald',sans-serif;font-size:20px;font-weight:700;color:#FFD700;margin:28px 0 10px;letter-spacing:.04em;">${linha.slice(3)}</h2>`;
+      if(linha.startsWith('> '))return`<blockquote style="border-left:3px solid #FFD700;padding:12px 18px;margin:18px 0;background:rgba(255,215,0,.08);font-style:italic;color:#aaa;border-radius:0 4px 4px 0;">${linha.slice(2)}</blockquote>`;
       let l=linha.replace(/\*\*(.+?)\*\*/g,'<strong style="color:#fff;">$1</strong>').replace(/_(.+?)_/g,'<em>$1</em>');
       return`<p>${l}</p>`;
     }).filter(Boolean).join('');
   }
-  const paras=parseConteudo(rawTexto).split('</p>').filter(p=>p.trim());
-  // Injeta anúncio após 2º parágrafo se configurado
+  let htmlConteudo=parseConteudo(rawTexto);
+  // Injeta anúncio após 2º </p> sem quebrar h2/img/iframe
   try{
     const ads=JSON.parse(localStorage.getItem('rt_ads')||'{}');
-    if(ads.art_img&&paras.length>2){
-      paras.splice(2,0,`<div class="ad-article" id="ad-art"><div class="ad-slot" style="border:none;background:none;cursor:default;"><a href="${ads.art_link||'#'}" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="${ads.art_img}" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:6px;" alt="Publicidade"/></a></div></div>`);
+    if(ads.art_img){
+      const adHtml=`<div class="ad-article" id="ad-art"><div class="ad-slot" style="border:none;background:none;cursor:default;"><a href="${ads.art_link||'#'}" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="${ads.art_img}" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:6px;" alt="Publicidade"/></a></div></div>`;
+      const idx=htmlConteudo.indexOf('</p>',htmlConteudo.indexOf('</p>')+1);
+      if(idx!==-1)htmlConteudo=htmlConteudo.slice(0,idx+4)+adHtml+htmlConteudo.slice(idx+4);
+      else htmlConteudo+=adHtml;
     }
   }catch(e){}
-  document.getElementById('m-body').innerHTML=paras.join('</p>');
+  document.getElementById('m-body').innerHTML=htmlConteudo;
   const rel=allNews.filter(n=>n.id!==id&&n.categoria===art.categoria).slice(0,3);
   document.getElementById('m-related').innerHTML=rel.length?`<p class="modal-related-title">Leia também</p><div class="related-grid">${rel.map(n=>`<div class="rel-card" onclick="openArt('${n.id}')"><img src="${n.imagem}" alt="${ea(n.titulo)}" style="object-position:${n.imgPosition||'center'};" onerror="this.src='https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&q=70'"/><h5>${n.titulo}</h5></div>`).join('')}</div>`:'';
   const m=document.getElementById('art-modal');
