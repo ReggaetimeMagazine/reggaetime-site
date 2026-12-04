@@ -1034,7 +1034,7 @@ function openArt(id,noPush){
       if(!linha.trim())return '';
       // YouTube embed
       if(linha.trim().startsWith('[yt:')){
-        const ytUrl=linha.trim().slice(4,-1);
+        const ytUrl=linha.trim().replace(/^\[yt:/,'').replace(/\][\s\r]*$/,'').trim();
         const m=ytUrl.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/)?)([a-zA-Z0-9_-]{11})/);
         const videoId=m?m[1]:'';
         if(videoId)return`<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:8px;margin:20px 0;"><iframe src="https://www.youtube.com/embed/${videoId}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;" allowfullscreen loading="lazy"></iframe></div>`;
@@ -1042,7 +1042,7 @@ function openArt(id,noPush){
       }
       // Imagem inline
       if(linha.trim().startsWith('[img:')){
-        const src=linha.trim().slice(5,-1);
+        const src=linha.trim().replace(/^\[img:/,'').replace(/\][\s\r]*$/,'').trim();
         return`<img src="${src}" style="max-width:100%;border-radius:6px;margin:20px 0;display:block;" alt=""/>`;
       }
       if(linha.startsWith('## '))return`<h2 style="font-family:'Oswald',sans-serif;font-size:20px;font-weight:700;color:#8B6914;margin:28px 0 10px;letter-spacing:.04em;border-left:3px solid #B8860B;padding-left:10px;">${linha.slice(3)}</h2>`;
