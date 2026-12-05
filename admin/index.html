@@ -1915,7 +1915,7 @@ function parseConteudo(texto){
     if(!linha.trim())return '';
     // Vídeo YouTube inline
     if(linha.trim().startsWith('[yt:')){
-      const ytUrl=linha.trim().slice(4,-1);
+      const ytUrl=linha.trim().replace(/^\[yt:/,'').replace(/\][\s\r]*$/,'').trim();
       let videoId='';
       const m=ytUrl.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/)?)([a-zA-Z0-9_-]{11})/);
       if(m)videoId=m[1];
@@ -1926,11 +1926,11 @@ function parseConteudo(texto){
     }
     // Imagem inline
     if(linha.trim().startsWith('[img:')){
-      const src=linha.trim().slice(5,-1);
+      const src=linha.trim().replace(/^\[img:/,'').replace(/\][\s\r]*$/,'').trim();
       return `<img src="${src}" style="max-width:100%;border-radius:6px;margin:16px 0;display:block;" alt=""/>`;
     }
     // Subtítulo
-    if(linha.startsWith('## ')) return `<h2>${linha.slice(3)}</h2>`;
+    if(linha.startsWith('## ')) return `<h2 style="font-family:'Oswald',sans-serif;font-size:20px;font-weight:700;color:#8B6914;margin:28px 0 10px;letter-spacing:.04em;border-left:3px solid #B8860B;padding-left:10px;">${linha.slice(3)}</h2>`;
     // Citação
     if(linha.startsWith('> ')) return `<blockquote>${linha.slice(2)}</blockquote>`;
     // Negrito e itálico inline
