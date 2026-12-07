@@ -1040,6 +1040,14 @@ function openArt(id,noPush){
         if(videoId)return`<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:8px;margin:20px 0;"><iframe src="https://www.youtube.com/embed/${videoId}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;" allowfullscreen loading="lazy"></iframe></div>`;
         return`<a href="${ytUrl}" target="_blank" style="color:#FFD700;">${ytUrl}</a>`;
       }
+      // Link clicável inline
+      if(linha.trim().startsWith('[link:')){
+        const inner=linha.trim().replace(/^\[link:/,'').replace(/\][\s\r]*$/,'').trim();
+        const sep=inner.indexOf('|');
+        const url=sep!==-1?inner.slice(0,sep).trim():inner;
+        const label=sep!==-1?inner.slice(sep+1).trim():inner;
+        return`<p><a href="${url}" target="_blank" rel="noopener" style="color:#8B6914;font-weight:600;text-decoration:underline;">${label}</a></p>`;
+      }
       // Imagem inline
       if(linha.trim().startsWith('[img:')){
         const src=linha.trim().replace(/^\[img:/,'').replace(/\][\s\r]*$/,'').trim();
