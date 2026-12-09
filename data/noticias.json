@@ -1,6 +1,19 @@
 {
   "noticias": [
     {
+      "id": "reggae-mobiliza-acao-solidaria-em-uganda-para-ajudar-maes-e-bebes-prematuros",
+      "titulo": "Reggae mobiliza ação solidária em Uganda para ajudar mães e bebês prematuros",
+      "resumo": "Iniciativa realizada na cidade de Hoima une música, esporte e solidariedade em benefício da saúde materna e neonatal, com doação de kits e compromisso de fornecimento de equipamentos hospitalares.",
+      "conteudo": "A cultura reggae voltou a demonstrar seu potencial de mobilização social em Uganda, no continente africano.\n\nUma corrida beneficente realizada na cidade de Hoima reuniu moradores, profissionais da saúde e representantes da comunidade em uma iniciativa de apoio a mães e bebês prematuros.\n\nSegundo reportagem publicada nesta quarta-feira (9) pelo Nile Post, a mobilização reuniu os projetos **Reggae Run for Her** e **Prematurity Run**, em parceria com o Hospital Regional de Referência de Hoima e a Roots Liquor Stores.\n\n## Reggae além da música\n\nA iniciativa utilizou atividades esportivas e musicais para conscientizar a população sobre a importância da assistência materna e neonatal.\n\nGideon Emecu, diretor-executivo do Reggae Run Uganda, destacou os princípios de paz, união e amor presentes na cultura reggae como inspiração para a mobilização.\n\nDurante o evento, foram entregues kits de assistência materna ao hospital.\n\nO parlamentar Isingoma Patrick Obama Amooti também assumiu o compromisso de apoiar a aquisição de leitos para cuidados intensivos neonatais, avaliados em 5 milhões de xelins ugandenses.\n\n## Uma tradição de responsabilidade social\n\nO envolvimento do Reggae Run Uganda com causas coletivas não é recente.\n\nEm 2025, a iniciativa promoveu uma mobilização dedicada à preservação ambiental, reunindo centenas de participantes em Hoima.\n\nCom a edição de 2026 voltada à saúde de mães e recém-nascidos, o projeto reforça a dimensão social da cultura reggae.\n\nMais do que entretenimento, a música torna-se um instrumento de conscientização e mobilização comunitária, transformando princípios de solidariedade em ações concretas.",
+      "categoria": "Cultura",
+      "imagem": "/img/n/b837484fd4ddbe29.jpg",
+      "imgPosition": "96% 90%",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-09",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "satta-massagana-classico-dos-abyssinians-celebra-50-anos-de-historia-do-roots-re",
       "titulo": "Satta Massagana: clássico dos Abyssinians celebra 50 anos de história do roots reggae",
       "resumo": "Lançado oficialmente em 1976, o álbum de estreia dos Abyssinians completa cinco décadas, consolidado como uma das obras fundamentais do roots reggae e da expressão musical Rastafari.",
@@ -1148,6 +1161,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-09T03:51:05.831Z"
+    "exported": "2026-12-09T15:32:04.833Z"
   }
 }
