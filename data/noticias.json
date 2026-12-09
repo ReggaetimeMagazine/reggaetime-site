@@ -1,6 +1,20 @@
 {
   "noticias": [
     {
+      "id": "filha-de-toots-hibbert-anuncia-album-postumo-fireball-para-fevereiro-de-2027",
+      "titulo": "Filha de Toots Hibbert anuncia álbum póstumo Fireball para fevereiro de 2027",
+      "resumo": "Leba Hibbert anunciou um novo álbum póstumo de seu pai, Toots Hibbert. Intitulado Fireball, o trabalho foi coproduzido pelos dois e tem lançamento previsto para fevereiro de 2027, durante o Reggae Month, na Jamaica.",
+      "conteudo": "Seis anos após sua morte, a voz de um dos maiores nomes da história da música jamaicana está prestes a ganhar um novo capítulo.\n\n**Fireball**, álbum póstumo de Toots Hibbert, tem lançamento previsto para fevereiro de 2027, durante o Reggae Month, período dedicado à celebração do reggae na Jamaica.\n\nA informação foi revelada por sua filha, Leba Hibbert, em entrevista publicada pelo Jamaica Observer nesta terça-feira (8), data em que o artista completaria 84 anos.\n\n## Uma produção entre pai e filha\n\nO projeto reúne gravações realizadas no Reggae Centre, estúdio particular de Toots em Kingston, e foi coproduzido pelo cantor e por Leba.\n\nDurante mais de três décadas, ela acompanhou o pai em gravações e turnês internacionais, participando diretamente de sua trajetória musical.\n\n“Pensamos nele todos os dias, o tempo todo. Papai é inesquecível em todos os sentidos”, declarou Leba ao Jamaica Observer, em tradução livre.\n\nA cantora também participa de algumas das gravações do novo trabalho, conforme revelou ao South Florida Caribbean News.\n\n## A voz que ajudou a dar nome ao reggae\n\nFrederick Nathaniel “Toots” Hibbert foi um dos principais responsáveis pela popularização internacional da música jamaicana.\n\nEm 1968, ao lado dos Maytals, lançou Do The Reggay, composição frequentemente associada à popularização do nome do gênero.\n\nSua interpretação, marcada pela influência do soul e do gospel, ajudou a construir uma identidade musical reconhecida internacionalmente.\n\nEntre seus clássicos estão Pressure Drop, Funky Kingston, Bam Bam, Sweet And Dandy e 54-46 That's My Number.\n\nToots faleceu em 11 de setembro de 2020, aos 77 anos, deixando uma obra que continua influenciando diferentes gerações de artistas.\n\n## O legado permanece vivo\n\nVencedor de dois Grammy Awards de Melhor Álbum de Reggae, por True Love, em 2005, e Got To Be Tough, em 2021, Toots deixou uma contribuição que ultrapassa as fronteiras da música jamaicana.\n\nLeba segue preservando essa memória também nos palcos, à frente do projeto The Maytals Featuring Leba Hibbert.\n\nNovos detalhes sobre Fireball deverão ser divulgados em breve. Até o momento, a data exata de lançamento e a lista oficial de faixas não foram anunciadas nas entrevistas consultadas.",
+      "categoria": "Lançamento",
+      "imagem": "/img/n/c9594e4ac9efc195.jpg",
+      "imgPosition": "96% 33%",
+      "imgCredito": "Divulgação",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-09",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "reggae-mobiliza-acao-solidaria-em-uganda-para-ajudar-maes-e-bebes-prematuros",
       "titulo": "Reggae mobiliza ação solidária em Uganda para ajudar mães e bebês prematuros",
       "resumo": "Iniciativa realizada na cidade de Hoima une música, esporte e solidariedade em benefício da saúde materna e neonatal, com doação de kits e compromisso de fornecimento de equipamentos hospitalares.",
@@ -1161,6 +1175,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-09T15:32:04.833Z"
+    "exported": "2026-12-09T15:38:27.331Z"
   }
 }
