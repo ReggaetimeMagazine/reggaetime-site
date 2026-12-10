@@ -1,6 +1,19 @@
 {
   "noticias": [
     {
+      "id": "gilberto-gil-recebe-seu-15-titulo-de-doutor-honoris-causa-em-cerimonia-na-usp",
+      "titulo": "Gilberto Gil recebe seu 15º título de Doutor Honoris Causa em cerimônia na USP",
+      "resumo": "Gilberto Gil recebeu nesta quarta-feira (9) o título de Doutor Honoris Causa da Universidade de São Paulo. A homenagem reconhece sua contribuição à cultura brasileira e sua trajetória artística e intelectual. Em seu discurso, o músico dedicou a honraria aos mestres da cultura popular.",
+      "conteudo": "Aos 84 anos, Gilberto Gil acrescentou mais um importante reconhecimento à sua trajetória. O cantor, compositor e ex-ministro da Cultura recebeu, nesta quarta-feira (9), o título de **Doutor Honoris Causa da Universidade de São Paulo (USP)**.\n\nA cerimônia aconteceu no Centro de Difusão Internacional, na Cidade Universitária, em São Paulo. Segundo a Folha de S.Paulo, este é o 15º título dessa natureza recebido pelo artista.\n\nA homenagem foi proposta pela Escola de Comunicações e Artes (ECA) e aprovada pelo Conselho Universitário em 25 de agosto de 2026.\n\n## O reconhecimento dos saberes populares\n\nDurante a cerimônia, Gilberto Gil destacou a importância de aproximar o conhecimento acadêmico dos saberes construídos pelas manifestações populares brasileiras.\n\nConforme reportagem da Veja São Paulo, o artista dedicou a homenagem aos mestres anônimos da cultura popular, aos compositores dos morros e sertões, aos artistas perseguidos pela intolerância e aos estudantes beneficiados pelas políticas de inclusão.\n\nGil também reafirmou seu compromisso com a educação pública, o combate ao racismo e a promoção da igualdade.\n\nA solenidade contou com apresentações da Orquestra de Câmara da USP, que interpretou composições de seu repertório.\n\n## Uma ligação histórica com a USP\n\nA relação entre Gilberto Gil e a universidade atravessa gerações.\n\nDe acordo com registros da própria Escola de Comunicações e Artes, em 1973, após retornar do exílio, o músico realizou uma apresentação histórica para mais de mil pessoas na Escola Politécnica da USP.\n\nO encontro tornou-se um símbolo da resistência cultural universitária durante a ditadura militar brasileira.\n\n## Uma ponte entre Brasil e Jamaica\n\nA contribuição de Gilberto Gil para a música brasileira também passa por sua relação com a cultura jamaicana.\n\nEm 1979, o artista lançou sua versão de \"No Woman, No Cry\", popularizada por Bob Marley, com letra em português intitulada \"Não Chore Mais\".\n\nEm 2002, aprofundou essa conexão com o lançamento de \"Kaya N'Gan Daya\", álbum dedicado ao repertório de Marley e gravado parcialmente na Jamaica.\n\nSua aproximação com o reggae ajudou a ampliar a presença do gênero entre diferentes públicos brasileiros.\n\nA homenagem concedida pela USP reconhece uma trajetória marcada pelo diálogo entre culturas, pela liberdade artística e pela valorização do conhecimento produzido para além dos espaços acadêmicos.",
+      "categoria": "Cultura",
+      "imagem": "/img/n/753f69af2f3dace0.jpg",
+      "imgCredito": "Paulo Pinto/Agência Brasil.",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-10",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "vybz-kartel-conquista-sua-primeira-certificacao-no-canada-com-platina-dupla-para",
       "titulo": "Vybz Kartel conquista sua primeira certificação no Canadá com Platina Dupla para “Fever”",
       "resumo": "Dez anos após seu lançamento, “Fever”, de Vybz Kartel, conquista Platina Dupla no Canadá, tornando-se a primeira música do artista certificada no país. Gravada durante seu período de encarceramento, a faixa também possui certificações de Ouro nos Estados Unidos e no Reino Unido.",
@@ -1230,6 +1243,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-10T12:23:41.499Z"
+    "exported": "2026-12-10T13:08:11.170Z"
   }
 }
