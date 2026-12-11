@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "id": "dia-internacional-dos-direitos-humanos-o-legado-de-bob-marley-e-a-luta-do-reggae",
+      "titulo": "Dia Internacional dos Direitos Humanos: o legado de Bob Marley e a luta do reggae por liberdade e igualdade",
+      "resumo": "Celebrado em 10 de dezembro, o Dia Internacional dos Direitos Humanos reforça princípios que atravessam a história do reggae. Da resistência das comunidades marginalizadas da Jamaica às mensagens de Bob Marley, o gênero tornou-se uma expressão mundial da luta contra o racismo, a opressão e a desigua",
+      "conteudo": "Muito antes de conquistar as grandes paradas musicais e os palcos internacionais, o reggae já representava a voz daqueles que enfrentavam a desigualdade, a discriminação racial e a exclusão social.\n\nNeste 10 de dezembro, Dia Internacional dos Direitos Humanos, a mensagem que atravessa gerações da música jamaicana ganha uma dimensão especial.\n\nA data marca os 78 anos da Declaração Universal dos Direitos Humanos, adotada pela Assembleia Geral das Nações Unidas em 1948.\n\nEm 2026, a ONU apresenta o tema \"Making Humanity Together\" — Construindo a humanidade juntos —, incentivando ações coletivas em defesa da dignidade, da igualdade e da solidariedade.\n\n## Quando o reggae se tornou uma voz de resistência\n\nNascido em comunidades marginalizadas da Jamaica, especialmente na região oeste de Kingston, o reggae transformou experiências de exclusão social em expressão artística, espiritual e política.\n\nAo reconhecer o gênero como Patrimônio Cultural Imaterial da Humanidade, em 2018, a UNESCO destacou sua contribuição para o debate internacional sobre injustiça, resistência, amor e humanidade.\n\nMais do que um gênero musical, o reggae tornou-se um instrumento de conscientização capaz de atravessar fronteiras, idiomas e diferenças culturais.\n\n## Bob Marley e a defesa dos direitos humanos\n\nEntre os artistas que internacionalizaram essa mensagem, Bob Marley ocupa uma posição central.\n\nEm 1976, Bob Marley & The Wailers lançaram \"War\", faixa do álbum Rastaman Vibration, inspirada no discurso apresentado pelo imperador etíope Haile Selassie I à Assembleia Geral das Nações Unidas, em 4 de outubro de 1963.\n\nA música denuncia a hierarquia racial, a discriminação e a ausência de igualdade entre os povos, relacionando essas injustiças à impossibilidade de alcançar uma paz duradoura.\n\nA ligação entre a composição e o discurso de Selassie também está documentada nos próprios registros das Nações Unidas.\n\nCinquenta anos após seu lançamento, \"War\" permanece como uma das expressões mais emblemáticas do compromisso do reggae com a justiça social.\n\n## Uma mensagem que permanece necessária\n\nNeste Dia Internacional dos Direitos Humanos, o perfil oficial de Rita Marley também compartilhou uma imagem de Bob Marley em referência à celebração.\n\nO gesto remete à dimensão social de um legado que não se limita ao entretenimento.\n\nCelebrar o reggae é também reconhecer suas raízes, compreender as desigualdades que marcaram seu nascimento e preservar a mensagem de liberdade e dignidade que atravessa sua história.\n\nO reggae não nasceu apenas para fazer o mundo dançar. Nasceu também para fazê-lo ouvir.",
+      "categoria": "Cultura",
+      "imagem": "/img/n/835fa288eacd246b.jpg",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-10",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "gilberto-gil-recebe-seu-15-titulo-de-doutor-honoris-causa-em-cerimonia-na-usp",
       "titulo": "Gilberto Gil recebe seu 15º título de Doutor Honoris Causa em cerimônia na USP",
       "resumo": "Gilberto Gil recebeu nesta quarta-feira (9) o título de Doutor Honoris Causa da Universidade de São Paulo. A homenagem reconhece sua contribuição à cultura brasileira e sua trajetória artística e intelectual. Em seu discurso, o músico dedicou a honraria aos mestres da cultura popular.",
@@ -1243,6 +1255,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-10T13:08:11.170Z"
+    "exported": "2026-12-11T00:54:09.387Z"
   }
 }
