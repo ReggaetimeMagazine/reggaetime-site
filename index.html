@@ -476,6 +476,10 @@ a.alink{color:inherit;text-decoration:none;}
           <a href="#" data-cat="Lançamento" onclick="filterCat(event,'Lançamento');toggleNavMais()">Lançamento</a>
           <a href="#" data-cat="Hall da Fama" onclick="filterCat(event,'Hall da Fama');toggleNavMais()">Hall da Fama</a>
           <a href="#" data-cat="Collab" onclick="filterCat(event,'Collab');toggleNavMais()">Collab</a>
+          <a href="#" data-cat="Sound System" onclick="filterCat(event,'Sound System');toggleNavMais()">Sound System</a>
+          <a href="#" data-cat="Literatura" onclick="filterCat(event,'Literatura');toggleNavMais()">Literatura</a>
+          <a href="#" data-cat="Cinema" onclick="filterCat(event,'Cinema');toggleNavMais()">Cinema</a>
+          <a href="#" data-cat="Policial" onclick="filterCat(event,'Policial');toggleNavMais()">Policial</a>
         </div>
       </div>
       <a href="#records-section" onclick="scrollToRecords(event)" class="nav-records-btn">
@@ -601,6 +605,10 @@ a.alink{color:inherit;text-decoration:none;}
         <a href="#" onclick="filterCat(event,'Jamaica')">Jamaica</a>
         <a href="#" onclick="filterCat(event,'Entrevista')">Entrevistas</a>
         <a href="#" onclick="filterCat(event,'Shows e Eventos')">Shows e Eventos</a>
+        <a href="#" onclick="filterCat(event,'Sound System')">Sound System</a>
+        <a href="#" onclick="filterCat(event,'Literatura')">Literatura</a>
+        <a href="#" onclick="filterCat(event,'Cinema')">Cinema</a>
+        <a href="#" onclick="filterCat(event,'Policial')">Policial</a>
         <a href="#records-section" onclick="scrollToRecords(event);return false;" style="color:var(--accent);">⬤ Records</a>
       </div>
       <div class="footer-col">
@@ -992,7 +1000,7 @@ function filterCat(e,cat){
   document.getElementById('section-title').textContent=cat?cat.toUpperCase():'Últimas Notícias';
   document.querySelectorAll('nav a[data-cat], .nav-mais-drop a[data-cat]').forEach(a=>a.classList.toggle('active',a.dataset.cat===cat));
   // Destaca botão "Mais" se categoria ativa está no dropdown
-  const dropCats=['Cultura','Lançamento','Hall da Fama','Collab'];
+  const dropCats=['Cultura','Lançamento','Hall da Fama','Collab','Sound System','Literatura','Cinema','Policial'];
   const btn=document.querySelector('.nav-mais-btn');
   if(btn)btn.classList.toggle('active-drop', dropCats.includes(cat));
   document.querySelectorAll('.tag-pill').forEach(a=>a.classList.toggle('active',a.dataset.cat===cat));
