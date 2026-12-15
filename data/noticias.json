@@ -1,6 +1,20 @@
 {
   "noticias": [
     {
+      "id": "morre-wally-serote-poeta-sul-africano-que-fez-da-literatura-um-instrumento-de-re",
+      "titulo": "Morre Wally Serote, poeta sul-africano que fez da literatura um instrumento de resistência ao apartheid",
+      "resumo": "Mongane Wally Serote morreu nesta terça-feira (15), aos 82 anos. Poeta, escritor e ativista sul-africano, dedicou sua trajetória literária e política à luta contra a segregação racial, tornando-se uma das principais vozes da literatura africana contemporânea.",
+      "conteudo": "O poeta, escritor e ativista sul-africano Mongane Wally Serote morreu nesta terça-feira (15), aos 82 anos, após um breve período de doença. O falecimento foi confirmado pelo Congresso Nacional Africano (ANC).\n\nReconhecido internacionalmente por sua produção literária, Serote dedicou décadas de sua vida à denúncia da violência racial e à luta pela liberdade do povo negro sul-africano.\n\n## A poesia como instrumento de resistência\n\nNascido em 8 de maio de 1944, em Sophiatown, Joanesburgo, Serote cresceu em Alexandra e estudou em Soweto, regiões profundamente marcadas pelas desigualdades impostas pelo apartheid.\n\nEm 1969, foi preso sob a Lei do Terrorismo, permanecendo nove meses em confinamento solitário, sem julgamento.\n\nEm 1972, publicou sua primeira coletânea de poemas, \"Yakhal'inkomo\", título que significa \"o grito do gado\" em zulu e que também faz referência ao álbum do saxofonista sul-africano Winston Mankunku Ngozi.\n\nA obra recebeu o Prêmio Ingrid Jonker de poesia em 1973.\n\nEntre suas outras publicações estão \"Third World Express\", \"No Baby Must Weep\" e o romance \"To Every Birth Its Blood\", trabalhos que abordam a opressão racial, a identidade negra e a resistência coletiva.\n\n## A arte na luta pela libertação africana\n\nContemplado com uma bolsa Fulbright, Serote estudou na Universidade Columbia, nos Estados Unidos, onde concluiu seu mestrado em Belas Artes em 1979.\n\nDurante o exílio em Botsuana, participou da criação do Medu Art Ensemble, coletivo que mobilizava artistas e profissionais da cultura na resistência ao apartheid.\n\nSua atuação demonstrava que a luta pela liberdade também envolvia a preservação da identidade cultural, da memória e do direito de um povo contar sua própria história.\n\nSerote retornou à África do Sul em 1990, período em que as organizações de resistência ao apartheid voltaram à legalidade.\n\n## Da literatura à construção da democracia\n\nEm 1994, após as primeiras eleições democráticas multirraciais da África do Sul, tornou-se parlamentar pelo Congresso Nacional Africano.\n\nParticipou dos trabalhos da Assembleia Constitucional que resultaram na adoção da Constituição sul-africana de 1996.\n\nEm 2007, recebeu a Ordem de Ikhamanga, na categoria prata, pelo reconhecimento de sua contribuição à literatura e à democracia.\n\nEm 2018, tornou-se o terceiro poeta laureado nacional da África do Sul.\n\nO Parlamento sul-africano e o Ministério do Esporte, Artes e Cultura divulgaram homenagens ao escritor nesta terça-feira, destacando sua contribuição para a literatura, a liberdade e a construção democrática do país.\n\n## Fontes\n\nBBC News:\nhttps://www.bbc.com/news/articles/cq8j4z9w13myo\n\nParlamento da África do Sul:\nhttps://www.parliament.gov.za/press-releases/parliaments-presiding-officers-pay-tribute-prof-mongane-wally-serote\n\nAgência de Notícias do Governo Sul-Africano:\nhttps://www.sanews.gov.za/south-africa/mckenzie-mourns-literary-icon-wally-serote\n\nSABC News:\nhttps://www.sabcnews.com/sabcnews/struggle-stalwart-and-poet-dr-wally-serote-dies-at-82/",
+      "categoria": "Internacional",
+      "imagem": "/img/n/3d893c222fe96b26.jpg",
+      "imgPosition": "52% 30%",
+      "imgCredito": "SAnews.gov.za",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-15",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "ocupacao-sound-system-promove-sete-oficinas-gratuitas-de-formacao-cultural-em-fe",
       "titulo": "Ocupação Sound System promove sete oficinas gratuitas de formação cultural em Feira de Santana",
       "resumo": "Feira de Santana recebe, nos dias 19 e 20 de dezembro, sete oficinas gratuitas voltadas à cultura sound system, incluindo dancehall, discotecagem, produção musical e grafite, além de uma programação musical aberta ao público.",
@@ -1494,6 +1508,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-15T20:42:23.794Z"
+    "exported": "2026-12-15T23:49:08.162Z"
   }
 }
