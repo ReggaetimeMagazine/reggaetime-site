@@ -1,6 +1,20 @@
 {
   "noticias": [
     {
+      "id": "declarada-uma-ilha-stem-em-2024-jamaica-amplia-investimentos-em-educacao-tecnolo",
+      "titulo": "Declarada uma ilha STEM em 2024, Jamaica amplia investimentos em educação tecnológica e inovação",
+      "resumo": "A Jamaica busca ampliar sua participação na economia tecnológica mundial por meio da formação de profissionais em inteligência artificial, da modernização da infraestrutura digital e de projetos voltados ao desenvolvimento científico.",
+      "conteudo": "Conhecida internacionalmente por sua contribuição à música, à cultura e ao esporte, a Jamaica busca ampliar sua participação em outro setor da economia mundial: o desenvolvimento científico e tecnológico.\n\nOs novos projetos do país foram discutidos durante a décima edição da conferência Tech Beach Retreat, realizada entre 2 e 5 de dezembro de 2026, em Green Island, na região de Hanover.\n\nA estratégia dá continuidade ao compromisso assumido pelo primeiro-ministro Andrew Holness em 24 de abril de 2024, quando declarou oficialmente a Jamaica uma \"ilha STEM\".\n\nA sigla representa quatro áreas do conhecimento: ciência, tecnologia, engenharia e matemática.\n\n## A formação de uma nova geração de profissionais\n\nA Universidade de Tecnologia da Jamaica (UTech) está entre as instituições envolvidas na transformação tecnológica do país.\n\nEm parceria com o Amber Group e o HEART/NSTA Trust, a universidade desenvolve um programa de formação acelerada em inteligência artificial.\n\nA primeira turma, composta por aproximadamente 100 estudantes, tem conclusão prevista para novembro de 2027.\n\nA iniciativa busca preparar profissionais capazes de desenvolver soluções tecnológicas aplicáveis tanto ao setor público quanto à iniciativa privada.\n\nEm entrevista publicada pelo Miami Herald em 11 de dezembro, Kevin Brown, presidente da universidade, defendeu que os jamaicanos também participem do desenvolvimento das tecnologias que consomem.\n\n## Jamaica avalia projeto bilionário de inteligência artificial\n\nO governo jamaicano também está analisando a viabilidade de uma zona econômica especial estruturada em torno de um complexo de inteligência artificial.\n\nO empreendimento, que seria financiado pela iniciativa privada, poderá atender setores como agricultura, logística e serviços especializados.\n\nA proposta prevê uma avaliação de seis meses, coordenada pela Autoridade Nacional de Reconstrução e Resiliência (NaRRA).\n\nEntre as condições discutidas estão a geração própria de energia e a preservação dos recursos hídricos da ilha.\n\nO memorando firmado com investidores possui caráter exploratório. A execução do empreendimento ainda depende de estudos de viabilidade, avaliação ambiental e aprovação governamental.\n\n## Ciência, cultura e desenvolvimento econômico\n\nA declaração de 2024 já contemplava a possibilidade de utilizar a tecnologia para ampliar as oportunidades econômicas relacionadas ao patrimônio cultural jamaicano, incluindo a música e as artes.\n\nEm novembro de 2026, durante a abertura do Mês da Ciência e Tecnologia, o ministro Andrew Wheatley defendeu que o país desenvolva, produza e exporte suas próprias soluções tecnológicas, em vez de permanecer dependente de tecnologias desenvolvidas no exterior.\n\nA proposta envolve transformar pesquisas, conhecimentos e iniciativas locais em produtos e serviços comercialmente viáveis.\n\n## Os desafios da transformação tecnológica\n\nApesar das iniciativas anunciadas, a Jamaica ainda enfrenta obstáculos relacionados à infraestrutura e ao desenvolvimento científico.\n\nO Índice Global de Inovação de 2026, publicado pela Organização Mundial da Propriedade Intelectual (OMPI), aponta avanços em quatro indicadores de curto prazo e resultados negativos em outros três.\n\nEntre os dados apresentados estão o crescimento de 1,2% na conectividade por banda larga fixa entre 2023 e 2024 e a redução de 15,7% nas publicações científicas entre 2024 e 2025.\n\nA formação de profissionais, a ampliação da infraestrutura e o financiamento de pesquisas permanecem entre os desafios para consolidar a participação jamaicana na economia do conhecimento.",
+      "categoria": "Jamaica",
+      "imagem": "/img/n/1505218e642746c3.jpg",
+      "imgPosition": "35% 67%",
+      "imgCredito": "Professor Sean Thorpe conversa com estudantes da turma inaugural no Laboratório Nacional de IA da Jamaica. Foto: Universidade de Tecnologia da Jamaica (UTech).",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-15",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "morre-wally-serote-poeta-sul-africano-que-fez-da-literatura-um-instrumento-de-re",
       "titulo": "Morre Wally Serote, poeta sul-africano que fez da literatura um instrumento de resistência ao apartheid",
       "resumo": "Mongane Wally Serote morreu nesta terça-feira (15), aos 82 anos. Poeta, escritor e ativista sul-africano, dedicou sua trajetória literária e política à luta contra a segregação racial, tornando-se uma das principais vozes da literatura africana contemporânea.",
@@ -1508,6 +1522,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-15T23:49:08.162Z"
+    "exported": "2026-12-16T21:15:44.682Z"
   }
 }
