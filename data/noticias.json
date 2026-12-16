@@ -1,6 +1,20 @@
 {
   "noticias": [
     {
+      "id": "capleton-recebe-homenagem-durante-o-ghetto-splash-em-kingston",
+      "titulo": "Capleton recebe homenagem durante o Ghetto Splash em Kingston",
+      "resumo": "Capleton foi um dos artistas escolhidos para receber homenagens na 37ª edição do Ghetto Splash, evento comunitário realizado em Kingston que promove o acesso gratuito à música jamaicana.",
+      "conteudo": "A contribuição de Capleton para a música jamaicana e para a trajetória do Ghetto Splash foi reconhecida durante a 37ª edição do evento, realizada na noite desta terça-feira (15), no Waterhouse Mini Stadium, em Drewsland, Kingston.\n\nDe acordo com a publicação que circula nas redes sociais, o artista conhecido como \"The Fireman\" recebeu uma placa comemorativa dos organizadores.\n\nCapleton, Peter Metro e Beres Hammond foram os três veteranos escolhidos pela organização para receber homenagens nesta edição, em reconhecimento à participação na construção da história do evento.\n\n## Uma tradição das comunidades jamaicanas\n\nRealizado pela primeira vez em 1989, o Ghetto Splash surgiu com a proposta de proporcionar acesso gratuito à música ao vivo para moradores de comunidades populares da Jamaica, além de oferecer espaço para artistas emergentes.\n\nDocumentos do CHASE Fund, instituição jamaicana de financiamento à cultura, registram que a edição de 2015 reuniu mais de dez mil pessoas no Waterhouse Mini Stadium.\n\nO evento também possui um histórico de apoio a projetos comunitários.\n\n## O retorno após o furacão Melissa\n\nA edição de 2026 marcou o retorno do Ghetto Splash após a suspensão do evento no ano anterior, em decorrência dos impactos provocados pelo furacão Melissa no oeste da Jamaica.\n\nPatrick Roberts, organizador do festival, explicou à imprensa jamaicana que a realização de uma celebração naquele momento seria incompatível com as dificuldades enfrentadas pelas comunidades atingidas.\n\nMesmo diante de dificuldades para obter patrocínios neste ano, a organização manteve a entrada gratuita, contando com o apoio de artistas, empresas e instituições.\n\nA programação reuniu diferentes gerações do reggae e do dancehall, com nomes como Luciano, Tarrus Riley, Turbulence, George Nooks, Bugle, Skeng e Tommy Lee Sparta.\n\n## O legado de Capleton\n\nNascido em 13 de abril de 1967, na região de Saint Mary, Clifton George Bailey III consolidou sua carreira artística entre o dancehall e o reggae de mensagem Rastafari.\n\nCom álbuns como \"Prophecy\" (1995), \"I-Testament\" (1997) e \"More Fire\" (2000), Capleton tornou-se uma das principais referências da música jamaicana a partir da década de 1990.\n\nA homenagem do Ghetto Splash reconhece também sua ligação com os eventos comunitários que ajudam a preservar e renovar a cultura musical da Jamaica.\n\n## Fontes\n\nReggae Vibe Radio Magazine — 15/12/2026:\nhttps://reggaevibe.org/magazine/ghetto-splash-returns-to-waterhouse-tonight-for-37th-staging-honouring\n\nReggaeville — Programação oficial:\nhttps://www.reggaeville.com/dates/festival-details/ghetto-splash-2026/lineup/\n\nCHASE Fund — Relatório anual de 2016:\nhttps://chase.org.jm/wp-content/uploads/2018/02/ANNUAL-REPORT-2016.pdf",
+      "categoria": "Hall da Fama",
+      "imagem": "/img/n/1efbb3dc5e60f359.jpg",
+      "imgPosition": "41% 9%",
+      "imgCredito": "Santos Diaz / Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Capleton1.jpg) (CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)).",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-16",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "declarada-uma-ilha-stem-em-2024-jamaica-amplia-investimentos-em-educacao-tecnolo",
       "titulo": "Declarada uma ilha STEM em 2024, Jamaica amplia investimentos em educação tecnológica e inovação",
       "resumo": "A Jamaica busca ampliar sua participação na economia tecnológica mundial por meio da formação de profissionais em inteligência artificial, da modernização da infraestrutura digital e de projetos voltados ao desenvolvimento científico.",
@@ -1522,6 +1536,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-16T21:15:44.682Z"
+    "exported": "2026-12-16T23:11:30.243Z"
   }
 }
