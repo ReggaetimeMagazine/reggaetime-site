@@ -1,6 +1,20 @@
 {
   "noticias": [
     {
+      "id": "comite-da-onu-recomenda-que-jamaica-revogue-legislacao-colonial-que-criminaliza-",
+      "titulo": "Comitê da ONU recomenda que Jamaica revogue legislação colonial que criminaliza relações sexuais entre homens",
+      "resumo": "O Comitê de Direitos Humanos das Nações Unidas recomendou que a Jamaica revogue dispositivos de uma legislação de 1864, estabelecida durante o domínio colonial britânico, que prevê penas de até dez anos de prisão por determinados atos sexuais consensuais.",
+      "conteudo": "O Comitê de Direitos Humanos das Nações Unidas recomendou que a Jamaica revogue dispositivos de uma legislação estabelecida em 1864, durante o domínio colonial britânico, que criminalizam relações sexuais consensuais entre pessoas do mesmo sexo.\n\nA recomendação integra o documento CCPR/C/JAM/CO/5, publicado em 25 de novembro de 2026, após a quinta avaliação periódica da Jamaica sobre o cumprimento do Pacto Internacional sobre Direitos Civis e Políticos.\n\nO assunto ganhou repercussão na imprensa jamaicana em 11 de dezembro, com uma reportagem do Jamaica Gleaner, e posteriormente na imprensa internacional.\n\n## Uma legislação anterior à independência\n\nA Offences Against the Person Act entrou em vigor em 1º de janeiro de 1864, quase um século antes de a Jamaica conquistar sua independência do Reino Unido, em 6 de agosto de 1962.\n\nEntre os dispositivos questionados estão as seções 76, 77 e 79.\n\nA seção 76 estabelece pena de até dez anos de prisão com trabalhos forçados para o delito denominado \"buggery\" na legislação jamaicana.\n\nA seção 77 prevê penas de até sete anos para tentativas e outras condutas relacionadas, enquanto a seção 79 estabelece até dois anos de prisão para determinados atos sexuais entre homens, praticados em ambientes públicos ou privados.\n\nA recomendação internacional refere-se especificamente à descriminalização de relações consensuais entre adultos.\n\n## A proteção constitucional da legislação\n\nEm 2011, a Jamaica reformulou sua Carta de Direitos e Liberdades Fundamentais, mantendo dispositivos constitucionais que protegem determinadas leis relacionadas a delitos sexuais de questionamentos judiciais fundamentados nos direitos previstos pela Carta.\n\nO Comitê recomenda a retirada dessa proteção constitucional e a ampliação dos mecanismos legais de combate à discriminação.\n\nO documento também manifesta preocupação com relatos de violência e com as dificuldades enfrentadas pelas vítimas para denunciar esses episódios.\n\n## O posicionamento do governo jamaicano\n\nConforme reportagem publicada pelo Washington Blade em 15 de dezembro, o governo jamaicano informou ao Comitê que não compactua com violência ou discriminação contra qualquer indivíduo.\n\nEntretanto, declarou que não estava realizando uma revisão da legislação em questão.\n\nA posição acompanha uma resistência histórica de sucessivas administrações jamaicanas às solicitações internacionais de revogação desses dispositivos.\n\n## O cenário jurídico no Caribe\n\nA discussão ocorre em meio a mudanças legislativas e decisões judiciais em antigas colônias britânicas no Caribe.\n\nAntígua e Barbuda, Barbados, Dominica e São Cristóvão e Névis estão entre os países que descriminalizaram relações homossexuais consensuais nos últimos anos.\n\nEm novembro de 2026, o Comitê Judicial do Conselho Privado, sediado no Reino Unido, também decidiu pela derrubada de dispositivos semelhantes em Trinidad e Tobago.\n\nNa Jamaica, o advogado Maurice Tomlinson contesta judicialmente a legislação desde 2015. A Suprema Corte jamaicana rejeitou sua contestação em 2023, mas o processo segue pela via recursal.\n\n## O que muda com a recomendação da ONU?\n\nO documento das Nações Unidas não revoga automaticamente a legislação jamaicana.\n\nUma alteração depende dos procedimentos legislativos ou judiciais aplicáveis no país.\n\nAté o momento, não há anúncio de revogação dos dispositivos questionados.\n\n## Fontes\n\nNações Unidas — Documento CCPR/C/JAM/CO/5:\nhttps://digitallibrary.un.org/record/4134191/files/CCPR_C_JAM_CO_5-EN.pdf\n\nMinistério da Justiça da Jamaica — Offences Against the Person Act:\nhttps://laws.moj.gov.jm/library/statute/the-offences-against-the-person-act\n\nJamaica Gleaner — 11/12/2026:\nhttps://jamaica-gleaner.com/article/news/20261211/un-tells-jamaica-repeal-buggery-laws-remove-charter-shield\n\nWashington Blade — 15/12/2026:\nhttps://www.washingtonblade.com/2026/12/15/un-committee-urges-jamaica-to-repeal-colonial-era-sodomy-law/",
+      "categoria": "Jamaica",
+      "imagem": "/img/n/7ff7c32647ab89d6.jpg",
+      "imgPosition": "94% 45%",
+      "imgCredito": "bandeira da ONU no Palais Wilson, em Genebra. Foto: RomanDeckert / Wikimedia Commons (https://commons.wikimedia.org/wiki/File:UN-Palais-WoodrowWilson_Geneva_15112020.jpg), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-17",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "capleton-recebe-homenagem-durante-o-ghetto-splash-em-kingston",
       "titulo": "Capleton recebe homenagem durante o Ghetto Splash em Kingston",
       "resumo": "Capleton foi um dos artistas escolhidos para receber homenagens na 37ª edição do Ghetto Splash, evento comunitário realizado em Kingston que promove o acesso gratuito à música jamaicana.",
@@ -1549,6 +1563,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-17T02:55:08.606Z"
+    "exported": "2026-12-17T16:21:52.081Z"
   }
 }
