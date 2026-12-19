@@ -1,6 +1,19 @@
 {
   "noticias": [
     {
+      "id": "cantora-jamaicana-sevana-fara-sua-primeira-apresentacao-no-brasil-em-feira-de-sa",
+      "titulo": "Cantora jamaicana Sevana fará sua primeira apresentação no Brasil em Feira de Santana",
+      "resumo": "A cantora jamaicana Sevana estreia no Brasil neste domingo (20), em Feira de Santana, durante uma programação gratuita que promove o intercâmbio cultural entre a Jamaica e a Bahia.",
+      "conteudo": "",
+      "categoria": "Shows e Eventos",
+      "imagem": "/img/n/1a3a250f613df418.jpg",
+      "imgCredito": "Nickii Kane, via Cultura Preta",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-19",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "album-red-do-black-uhuru-alcanca-o-segundo-lugar-na-parada-de-reggae-do-itunes-n",
       "titulo": "Álbum Red do Black Uhuru alcança o segundo lugar na parada de reggae do iTunes nos Estados Unidos",
       "resumo": "Lançado em 1981 e produzido por Sly & Robbie, o clássico álbum Red alcançou a segunda posição na parada de álbuns de reggae do iTunes nos Estados Unidos. O grupo também prepara um novo projeto de dub para 2027.",
@@ -1588,6 +1601,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-19T02:34:43.219Z"
+    "exported": "2026-12-19T19:44:31.090Z"
   }
 }
