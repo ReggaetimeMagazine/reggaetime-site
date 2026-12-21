@@ -1,6 +1,19 @@
 {
   "noticias": [
     {
+      "id": "manu-chao-e-anunciado-na-programacao-cultural-da-posse-presidencial-de-lula",
+      "titulo": "Manu Chao é anunciado na programação cultural da posse presidencial de Lula",
+      "resumo": "Manu Chao foi anunciado entre as atrações internacionais do Festival do Brasil, que acontecerá em 5 de janeiro de 2027, em Brasília, durante as festividades da posse presidencial de Lula.",
+      "conteudo": "O músico franco-espanhol Manu Chao foi confirmado entre as atrações internacionais do Festival do Brasil, evento que integra as festividades da posse presidencial de Luiz Inácio Lula da Silva para seu quarto mandato.\n\nA apresentação está prevista para 5 de janeiro de 2027, na Esplanada dos Ministérios, em Brasília.\n\nO anúncio foi realizado neste domingo (20) pela primeira-dama Janja, durante uma transmissão ao vivo com o presidente e o deputado federal André Janones.\n\n## A trajetória musical de Manu Chao\n\nNascido em Paris, na França, em 21 de junho de 1961, filho de espanhóis, Manu Chao construiu uma carreira marcada pela diversidade de influências musicais e culturais.\n\nEm 1987, fundou a banda Mano Negra, que combinava elementos do punk rock, ska, reggae e da música latina.\n\nSua carreira solo ganhou projeção internacional com o lançamento de \"Clandestino\", em 1998, álbum que aborda questões relacionadas à imigração, às fronteiras e às desigualdades sociais.\n\nEm 2001, lançou \"Próxima Estación: Esperanza\", trabalho que reúne músicas como \"Me Gustas Tú\" e \"Welcome to Tijuana\".\n\nSua relação com a música jamaicana está presente tanto na utilização de elementos do reggae e do dub quanto na construção rítmica de diversas composições.\n\n## A relação com a música brasileira\n\nManu Chao também estabeleceu conexões com a produção musical brasileira ao longo de sua trajetória.\n\nEm 2000, participou da produção do álbum \"Rádio Bemba\", do grupo pernambucano Mestre Ambrósio? \n\nEntre suas conexões mais conhecidas com o Brasil está a produção do álbum \"O Baile do Betão\", da banda pernambucana Mundo Livre S/A?\n\nSua relação com o país também está presente em gravações como \"Minha Galera\", integrante do álbum \"Clandestino\", cantada em português.\n\n## Festival do Brasil\n\nAlém de Manu Chao, a programação anunciada inclui Roger Waters, cofundador do Pink Floyd, e Tom Morello, guitarrista do Rage Against the Machine.\n\nEntre as atrações brasileiras estão BaianaSystem, Nação Zumbi, Chico César, Seu Jorge, Ney Matogrosso, Alceu Valença, Baco Exu do Blues e Zeca Baleiro.\n\nA Agência Brasil informa que a programação reunirá mais de 70 artistas, distribuídos em oito grandes apresentações.\n\nSegundo a coordenação do evento, os músicos não receberão cachês artísticos. A Embratur abriu uma chamada pública para empresas interessadas em patrocinar a programação cultural.\n\nO horário individual da apresentação de Manu Chao ainda não foi divulgado.\n\n## Serviço\n\nEvento: Festival do Brasil\nData: 5 de janeiro de 2027\nLocal: Esplanada dos Ministérios, Brasília (DF)\nProgramação geral: das 11h às 23h\n\n## Fontes\n\nAgência Brasil:\nhttps://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/janja-anuncia-mais-39-artistas-para-festa-da-posse-de-lula\n\nMetrópoles:\nhttps://www.metropoles.com/brasil/artistas-confirmados-posse-de-lula\n\nAnúncio oficial do PT:\nhttps://pt.org.br/posse-de-lula-tera-mais-de-70-artistas-no-festival-do-brasil/",
+      "categoria": "Nacional",
+      "imagem": "/img/n/9fba5ce8db8c5f22.jpg",
+      "imgCredito": "Sofia Dowbor / Radio Bemba (https://shorefire.com/roster/manu-chao?utm_source=chatgpt.com) e Leonardo Sá / Agência Senado, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Fachada_do_Congresso_Nacional_(48079561026).jpg).",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-21",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "reggae-e-bem-estar-animal-como-a-musica-pode-ajudar-os-caes-durante-as-festas-de",
       "titulo": "Reggae e bem-estar animal: como a música pode ajudar os cães durante as festas de fim de ano",
       "resumo": "Pesquisas científicas sobre o comportamento dos cães apontam benefícios da música na redução do estresse animal. Com a chegada das festas de fim de ano, o reggae pode integrar os cuidados complementares para proteger os animais dos efeitos dos fogos de artifício.",
@@ -1628,6 +1641,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-21T02:25:54.476Z"
+    "exported": "2026-12-21T02:34:49.562Z"
   }
 }
