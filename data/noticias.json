@@ -1,6 +1,19 @@
 {
   "noticias": [
     {
+      "id": "bandas-tailandesas-incorporam-ensinamentos-budistas-ao-reggae-jamaicano-e-desenv",
+      "titulo": "Bandas tailandesas incorporam ensinamentos budistas ao reggae jamaicano e desenvolvem uma identidade musical própria",
+      "resumo": "Bandas tailandesas incorporam elementos da cultura local e ensinamentos budistas ao reggae jamaicano. Grupos como Srirajah Rockers e Rootsman Creation exploram questões relacionadas à espiritualidade, à liberdade e ao comportamento humano em suas composições.",
+      "conteudo": "O reggae produzido na Tailândia tem incorporado características da cultura local, incluindo instrumentos tradicionais, composições em tailandês e referências aos ensinamentos budistas.\n\nEm reportagem publicada em 22 de dezembro de 2026, os jornalistas Huizhong Wu e Pirada Anuwech, da Associated Press (AP), destacam o trabalho das bandas Srirajah Rockers e Rootsman Creation.\n\nEntre os músicos entrevistados estão Win Chujitarom, vocalista do Srirajah Rockers, e Nat Losinkham, cantor e cofundador do Rootsman Creation. Suas composições estabelecem aproximações entre o reggae, a espiritualidade e questões presentes no cotidiano da sociedade tailandesa.\n\n## A identidade do reggae tailandês\n\nEmbora não exista uma data precisa para a chegada do reggae à Tailândia, grupos como T-Bone, Kai Jo Brothers e Job2Do contribuíram para o desenvolvimento de uma identidade local do gênero entre as décadas de 1990 e 2000.\n\nO Srirajah Rockers surgiu em 2003, a partir do interesse de três amigos da cidade de Sriracha pela música jamaicana.\n\nEm entrevista ao Fountain of Youth, integrantes do grupo explicaram que sua formação musical passou pelo ska, rocksteady, lovers rock, reggae, dub e pela cultura sound system.\n\nAo longo de sua trajetória, a banda incorporou sonoridades tradicionais tailandesas às suas produções, mantendo a liberdade de pensamento e de expressão entre os principais temas de seu trabalho.\n\nEssa identidade musical também pode ser encontrada no álbum \"Enduro\", lançado em 2024, e no projeto Srirajah Sound System.\n\n## Os ensinamentos budistas nas composições\n\nUm exemplo documentado dessa aproximação está na música \"Dhamma Nine Eyes\", do Rootsman Creation, lançada em 12 de outubro de 2020.\n\nCom letra escrita por Nat Losinkham, a composição apresenta referências à meditação vipassana, à concentração, à redução do ego e à impermanência.\n\nA vipassana é uma prática meditativa presente nas tradições budistas, voltada à observação e à compreensão da natureza da experiência humana.\n\nOs créditos disponibilizados pela Boonrun Records identificam a produção como um trabalho de reggae e dub tailandês, composto e produzido pelo próprio grupo.\n\nA gravação passou pelos estúdios Supergoods Studio e Jahrun31, com mixagem e masterização realizadas por Ga-pi, no Jahdub Studio, em Sriracha.\n\n## Reggae, Rastafari e budismo\n\nHistoricamente, o reggae jamaicano possui uma forte ligação com a cultura Rastafari, especialmente por meio de mensagens de resistência à opressão, liberdade, espiritualidade e justiça social.\n\nNa Tailândia, músicos encontram possibilidades de abordar alguns desses temas a partir de suas próprias referências culturais e espirituais.\n\nEssa aproximação artística não significa que o budismo e o Rastafari sejam tradições religiosas equivalentes, tampouco representa a criação de uma nova religião.\n\nO trabalho dessas bandas documenta uma das formas pelas quais o reggae foi assimilado fora da Jamaica, preservando elementos de sua origem musical enquanto incorpora experiências e referências da sociedade em que é produzido.\n\n## Fontes\n\nAssociated Press — Huizhong Wu e Pirada Anuwech, 22/12/2026:\nhttps://apnews.com/article/146cfe8cce36388fe8661d51ae3975d7\n\nFountain of Youth — Entrevista com Srirajah Rockers:\nhttps://www.fountainofyouth.gold/blog/srirajah-rockers\n\nBoonrun Records — Rootsman Creation, Dhamma Nine Eyes:\nhttps://boonrunrecords.bandcamp.com/track/dhamma-nine-eyes",
+      "categoria": "Cultura",
+      "imagem": "/img/n/14db3d28afc671c1.jpg",
+      "imgCredito": "Sakchai Lalit/AP (show de 31/10/2026) e John Alexi/Pexels (templo)",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-22",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "geraldo-alckmin-veta-integralmente-projeto-de-lei-que-proibia-alteracoes-nos-tex",
       "titulo": "Geraldo Alckmin veta integralmente projeto de lei que proibia alterações nos textos da Bíblia no Brasil",
       "resumo": "O vice-presidente Geraldo Alckmin, no exercício da Presidência da República, vetou integralmente o Projeto de Lei nº 4.606/2019, que proibia alterações, adaptações, supressões e acréscimos nos textos da Bíblia Sagrada.",
@@ -1682,6 +1695,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-22T16:59:04.088Z"
+    "exported": "2026-12-23T12:41:42.468Z"
   }
 }
