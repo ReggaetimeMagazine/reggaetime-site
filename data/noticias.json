@@ -1,6 +1,19 @@
 {
   "noticias": [
     {
+      "id": "como-toots-and-the-maytals-deram-nome-ao-reggae-em-1968",
+      "titulo": "Como Toots and The Maytals deram nome ao reggae em 1968",
+      "resumo": "O lançamento de “Do the Reggay”, dos Maytals, em 1968, marcou a popularização do nome reggae. Toots Hibbert atribuiu a origem da expressão a uma gíria jamaicana, embora o ritmo já fosse praticado antes da gravação.",
+      "conteudo": "Em 1968, a música jamaicana atravessava a transição do rocksteady para um novo estilo. O ritmo já circulava em Kingston quando Toots Hibbert, Nathaniel “Jerry” Mathias e Henry “Raleigh” Gordon, integrantes do The Maytals, lançaram “Do the Reggay”, produzido por Leslie Kong para o selo Beverley's.\n\nA gravação tornou-se uma referência na história do gênero por popularizar a palavra reggae como denominação musical.\n\nDa linguagem das ruas aos discos\n\nEm entrevista ao Jamaica Gleaner, resgatada pelo jornal em 2016, Hibbert contou que estava reunido com seus companheiros em Trench Town quando surgiu a expressão. Segundo o cantor, a palavra teria sido inspirada em “streggae”, gíria utilizada na Jamaica para se referir a pessoas que se vestiam de maneira desalinhada.\n\nO próprio Toots reconhecia que a batida já existia. Seu relato atribui à composição a popularização do nome, não a criação isolada do ritmo.\n\nA palavra começa a circular\n\nO pesquisador de etimologia David Wilton identificou um anúncio publicado no Daily Gleaner em 7 de setembro de 1968 que já utilizava a grafia “reggae” para divulgar uma nova dança em Kingston.\n\nNaquele mesmo ano, The Ethiopians lançaram “Reggae Hit the Town”, enquanto artistas como Roy Shirley e The Pioneers também incorporaram a palavra aos títulos de suas gravações.\n\nApesar de existirem interpretações diferentes sobre sua origem linguística, o single dos Maytals permanece reconhecido como um marco da difusão do termo.\n\nReconhecimento mundial\n\nEm 29 de novembro de 2018, a UNESCO inscreveu a música reggae da Jamaica na Lista Representativa do Patrimônio Cultural Imaterial da Humanidade. O reconhecimento destacou suas origens nas comunidades marginalizadas de Kingston e a contribuição do gênero para os debates sobre injustiça, resistência, amor e humanidade.",
+      "categoria": "Roots",
+      "imagem": "/img/n/71b142d9a06e1b76.jpg",
+      "imgCredito": "Reprodução / Classical Music. Disco: Pyramid / UK Reggae History.",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-25",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "vazamento-aponta-nova-camisa-do-ajax-em-homenagem-a-bob-marley",
       "titulo": "Vazamento aponta nova camisa do Ajax em homenagem a Bob Marley",
       "resumo": "O Ajax poderá voltar a homenagear Bob Marley em seu uniforme reserva na temporada 2027/2028. Segundo o Footy Headlines, o possível modelo celebra os 50 anos de “Three Little Birds” e traz detalhes nas cores Rastafari. A camisa ainda não foi apresentada oficialmente pelo clube.",
@@ -1722,6 +1735,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-25T22:52:24.572Z"
+    "exported": "2026-12-26T18:20:58.162Z"
   }
 }
