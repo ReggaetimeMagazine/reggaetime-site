@@ -1,6 +1,19 @@
 {
   "noticias": [
     {
+      "id": "releitura-de-bam-bam-de-sister-nancy-e-eleita-musica-do-ano-na-radio-do-tomorrow",
+      "titulo": "Releitura de “Bam Bam”, de Sister Nancy, é eleita música do ano na rádio do Tomorrowland",
+      "resumo": "A versão de HUGEL e SOLTO para o clássico jamaicano de 1982 venceu a votação anual da One World Radio e ultrapassou 528 milhões de streams no Spotify.",
+      "conteudo": "A música “Jamaican (Bam Bam)”, dos produtores franceses HUGEL e SOLTO, conquistou a primeira posição na edição de 2026 do The 500 of the Year, ranking anual da One World Radio, emissora oficial do festival de música eletrônica Tomorrowland.\n\nO resultado foi anunciado em 18 de dezembro, após cinco dias de contagem regressiva com as 500 faixas selecionadas. A primeira colocação foi definida por votação dos ouvintes da emissora em diferentes países.\n\nLançada em 7 de novembro de 2025 pela MoBlack Records, em parceria com a Make The Girls Dance Records, a produção incorpora a voz de Sister Nancy em “Bam Bam”, clássico jamaicano de 1982, e elementos do Coolie Dance riddim, criado pelo produtor Cordel “Skatta” Burrell.\n\nMais de meio bilhão de reproduções\n\nSegundo levantamento publicado pela World Music Views, a faixa ultrapassou 528 milhões de streams no Spotify até 22 de dezembro, tornando-se a gravação mais ouvida de HUGEL na plataforma.\n\nO desempenho também se refletiu nas paradas internacionais. A releitura encerrou 2026 na 12ª posição do ranking anual Hot Dance/Electronic Songs da Billboard e na 144ª colocação do Billboard Global 200, conforme o Jamaica Observer.\n\nA história por trás de “Bam Bam”\n\nSister Nancy, nome artístico de Ophlin Russell, gravou a versão original de “Bam Bam” para seu álbum de estreia, “One, Two”, lançado em 1982. Produzida por Winston Riley, a música utiliza o Stalag riddim e faz referência à composição homônima dos Maytals.\n\nAo longo de mais de quatro décadas, o registro da artista jamaicana foi incorporado a produções de diferentes gêneros, incluindo trabalhos de Lauryn Hill, Kanye West e Jay-Z.\n\nO reconhecimento da One World Radio evidencia a permanência dessa gravação do dancehall jamaicano no repertório internacional, agora também entre os ouvintes da música eletrônica.",
+      "categoria": "Internacional",
+      "imagem": "/img/n/0e3bcda92e28bf2f.jpg",
+      "imgCredito": "Reprodução / Alma Preta. Capa do single: MoBlack Records / Shazam.",
+      "destaque": false,
+      "trend": false,
+      "data": "2026-12-26",
+      "autor": "Reggaetime Staff"
+    },
+    {
       "id": "como-toots-and-the-maytals-deram-nome-ao-reggae-em-1968",
       "titulo": "Como Toots and The Maytals deram nome ao reggae em 1968",
       "resumo": "O lançamento de “Do the Reggay”, dos Maytals, em 1968, marcou a popularização do nome reggae. Toots Hibbert atribuiu a origem da expressão a uma gíria jamaicana, embora o ritmo já fosse praticado antes da gravação.",
@@ -1735,6 +1748,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-26T18:20:58.162Z"
+    "exported": "2026-12-26T18:38:15.587Z"
   }
 }
