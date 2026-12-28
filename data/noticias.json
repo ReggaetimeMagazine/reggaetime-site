@@ -35,8 +35,8 @@
       "imagem": "/img/n/d4ce074b8e25ed47.jpg",
       "imgPosition": "88% 11%",
       "imgCredito": "Reprodução / The Gleaner; ação solidária: Burning Spear / Facebook, via 254 Reggae Vibe.",
-      "destaque": false,
-      "trend": false,
+      "destaque": true,
+      "trend": true,
       "data": "2026-12-26",
       "autor": "Reggaetime Staff"
     },
@@ -141,8 +141,8 @@
       "categoria": "Nacional",
       "imagem": "/img/n/9fba5ce8db8c5f22.jpg",
       "imgCredito": "Sofia Dowbor / Radio Bemba (https://shorefire.com/roster/manu-chao?utm_source=chatgpt.com) e Leonardo Sá / Agência Senado, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Fachada_do_Congresso_Nacional_(48079561026).jpg).",
-      "destaque": false,
-      "trend": false,
+      "destaque": true,
+      "trend": true,
       "data": "2026-12-21",
       "autor": "Reggaetime Staff"
     },
@@ -701,8 +701,8 @@
       "categoria": "Internacional",
       "imagem": "/img/n/a721f928e093870e.jpg",
       "imgPosition": "40% 8%",
-      "destaque": false,
-      "trend": false,
+      "destaque": true,
+      "trend": true,
       "data": "2026-12-08",
       "autor": "Reggaetime Staff"
     },
@@ -796,9 +796,8 @@
       "categoria": "Shows e Eventos",
       "imagem": "/img/n/76d73568b6e494c4.jpg",
       "imgPosition": "90% 25%",
-      "destaque": true,
-      "trend": true,
-      "trendPos": 4,
+      "destaque": false,
+      "trend": false,
       "data": "2026-12-06",
       "autor": "Reggaetime Staff"
     },
@@ -876,9 +875,8 @@
       "categoria": "Lançamento",
       "imagem": "/img/n/7001bcfc1c43965b.jpg",
       "imgPosition": "87% 28%",
-      "destaque": true,
-      "trend": true,
-      "trendPos": 4,
+      "destaque": false,
+      "trend": false,
       "data": "2026-12-02",
       "autor": "Reggaetime Staff"
     },
@@ -929,9 +927,8 @@
       "categoria": "Lançamento",
       "imagem": "/img/n/f9acbf0cda73ed6e.jpg",
       "imgPosition": "87% 21%",
-      "destaque": true,
-      "trend": true,
-      "trendPos": 3,
+      "destaque": false,
+      "trend": false,
       "data": "2026-12-01",
       "autor": "Reggaetime Staff"
     },
@@ -1788,6 +1785,6 @@
     }
   },
   "meta": {
-    "exported": "2026-12-28T18:38:03.381Z"
+    "exported": "2026-12-28T19:33:31.607Z"
   }
 }
